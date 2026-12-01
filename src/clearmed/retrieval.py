@@ -15,7 +15,7 @@ def _embedding_function():
         model_name=MODEL_NAME
     )
 
-
+# Builds + saves a searchable database of medical glossary
 def build_index(docs: list[str]) -> None:
     if not docs:
         raise ValueError("Cannot index an empty list.")
@@ -43,7 +43,7 @@ def build_index(docs: list[str]) -> None:
         documents=docs
     )
 
-
+# Searches that database to find the most relevant medical definition
 def retrieve(query: str, k: int = 3) -> list[str]:
     if not query.strip():
         raise ValueError("Query cannot be empty.")
@@ -69,4 +69,3 @@ def retrieve(query: str, k: int = 3) -> list[str]:
     )
 
     return results["documents"][0] or []
-
