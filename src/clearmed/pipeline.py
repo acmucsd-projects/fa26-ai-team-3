@@ -13,6 +13,7 @@ from __future__ import annotations
 from typing import TypedDict
 
 from .agents import extractor, readability, refiner, simplifier, verifier
+from .retrieval import retrieve
 
 MAX_REFINE_PASSES = 2  # the ONLY loop in the system
 
@@ -31,9 +32,28 @@ def _extract(state: PipelineState) -> PipelineState:
     return {"atoms": extractor.extract(state["source"])}
 
 
+
 def _simplify(state: PipelineState) -> PipelineState:
-    draft = simplifier.simplify(state["source"], state["atoms"], state.get("definitions", ""))
-    return {"draft": draft, "refine_passes": 0}
+    # Use supplied definitions if the pipeline already has them.
+    definitions = state.get("definitions", "")
+
+    # Otherwise, search our glossary.
+    if not definitions:
+        matches = retrieve(state["atoms"], k=3)
+        definitions = "\n".join(matches)
+
+    # Pass the definitions to the Simplifier Agent.
+    draft = simplifier.simplify(
+        state["source"],
+        state["atoms"],
+        definitions
+    )
+
+    return {
+        "draft": draft,
+        "definitions": definitions,
+        "refine_passes": 0
+    }
 
 
 def _verify(state: PipelineState) -> PipelineState:
