@@ -1,0 +1,93 @@
+dataset,id,title,model,seconds,output
+PLABA,16445274,Hyperkalemia,qwen3.5:2b,12.92,"Hello! I've read this medical note, and I'm glad to explain it simply in plain English. Think of your **potassium** as the main electrical battery in your heart that makes it beat properly. When that level gets too high (called *hyperkalemia*), it can stop the heart from working normally—and that's serious, but manageable.
+
+Here is what the note is telling us:
+
+**1. What caused it?**
+The note mentions a few common ways potassium levels rise in your body:
+*   **Medications:** Some drugs change how your kidneys handle potassium, and others can directly stop potassium from getting inside your cells where it's needed most for heart function.
+*   **Illness or Dehydration:** Being sick or having low fluid levels often leads to an inability to get rid of potassium through your urine.
+*   **Diabetes (Long-term):** In people with long-term kidney issues from diabetes, a specific hormonal mismatch can cause this. Your kidneys aren't making the necessary hormone to move potassium into your cells, which builds up.
+
+**2. Is it dangerous right now?**
+Yes, if you have **typical signs or symptoms of heart trouble**—like an abnormal heartbeat or irregular rhythm—this is considered life-threatening. The note notes that a sudden jump in potassium numbers confirms this risk.
+
+**3. What do we check next?**
+Before deciding on complex treatments, doctors want to see your:
+*   Urine potassium levels
+*   How well your kidneys are filtering waste (creatinine)
+*   Your body's water balance (osmolarity)
+This information will help us figure out the root cause and tailor our treatment effectively.
+
+**4. What treatments might be needed?**
+The plan depends on why it happened, but generally includes two main strategies:
+
+*   **Immediate Protection (While Potassium is High):**
+    *   We may start with **Calcium IV**. This acts like a shield for your heart right now to stop dangerous rhythms from happening. *Note: This doesn't actually lower the potassium level in your blood.*
+    *   We can also give **Insulin and Glucose**, or use inhalers called ""beta-agonists."" These work fast to push potassium out of your cells into your urine rapidly.
+
+*   **Long-term Fix (After Stabilizing):**
+    *   Once the heart is safe, we'll focus on lowering the total amount of potassium in your body using methods like dialysis or specific medications, depending on why it started in the first place.
+
+**Bottom Line:** The condition itself isn't necessarily fatal if caught early and treated properly. However, because high potassium affects how well your heart beats, our priority is to protect your heartbeat while we sort out the cause.
+
+I hope this clarifies things for you! Let me know if you have any other questions."
+PLABA,9803200,Diagnosis and classification of diabetes mellitus: new criteria,qwen3.5:2b,14.47,"Hey there! I want to explain what these new medical guidelines mean for your care, written exactly in plain English so you can easily understand and act on it.
+
+Here's the bottom line: **The way we define and treat diabetes is getting simpler, more accurate, and earlier.**
+
+Think of this as a fresh ""rulebook"" for doctors to catch people with high sugar levels sooner, before they get hurt. Here is exactly what changed and why it matters for you:
+
+**1. The Names have Changed (IDDM vs. Type 2)**
+Doctors used to use old abbreviations like IDDM (Induced Diabetes Mellitus) or NIDDM (Nondiabetic Diabetes Mellitus). We are switching to the standard terms **""Type 1""** and **""Type 2.""**
+*   **What does this mean for you?** It means we treat these two types of diabetes with different strategies. Since there are two types, doctors now know which one your patient has better.
+
+**2. Diagnosis is Simpler**
+In the past, it took three blood tests to diagnose diabetes. Now, it requires just **two**. If a fasting blood sugar test shows a level of **126 mg/dL (7 mmol/L) or higher**, that confirms the diagnosis. This makes the process quicker and less confusing for patients.
+
+**3. When to Check Up: Starting at 45**
+*   **For most people:** You should start screening for diabetes at age **45**. Then, every few years (every three years), unless you have specific risk factors.
+*   **Why earlier?** Because if we find high sugar when someone is younger or has no symptoms, it's often easier to keep blood sugar in check and stop serious complications before they happen.
+
+**4. Who Needs You to Watch More Closely?**
+Not everyone needs to start the screening at 45. If you (or your family) have any of these risk factors, doctors should look for high blood sugar much earlier:
+*   Being overweight or obese.
+*   Having a first-degree relative (like a parent, sibling, or child) who has diabetes.
+*   High blood pressure (hypertension).
+*   High levels of triglycerides (hypertriglyceridemia).
+*   A history of high insulin resistance (impaired glucose homeostasis).
+
+**5. The Big Benefit: Preventing Trouble Later**
+The most important part of these updates is the outcome. Because we are detecting diabetes earlier and using more accurate tools:
+*   We can help keep blood sugar levels tight.
+*   This reduces the risk of major health problems in the future, including heart issues, eye damage, and nerve damage.
+
+**Summary Checklist for You:**
+*   **Age 45 or older:** Ask your doctor about checking for diabetes.
+*   **Family History:** If you know a relative has diabetes, discuss screening sooner than usual.
+*   **Lifestyle:** Maintaining healthy weight helps the blood sugar levels drop naturally and reduces the risk of complications.
+
+You've got this! Early detection gives you the best chance to stay healthy long-term."
+PLABA,1000139,Clozapine versus perphenazine: the value of the biochemical mode of action of neuroleptics in predicting their therapeutic activity,qwen3.5:2b,9.91,"Hello! I'm here to help you understand what this clinical note is really telling us about how certain medicines work for mental health issues. Let's break it down simply.
+
+**The Big Question:** Does the exact shape or chemical makeup of a medicine tell us exactly how it will treat someone?
+*(Note: The word ""relably"" in the text was likely meant to be ""reliably."")*
+
+**The Study They Did:**
+Doctors ran a special study where two medicines were compared under blind conditions (meaning neither the doctors nor the patients knew which drug was being tested). They looked at how well **Clozapine** and **Perphenazine** treated people with serious mental illnesses (psychoses) in different stages.
+
+**The Key Finding:**
+Here is the simple truth they discovered:
+*   **Clozapine** acts mostly like it blocks brain signals that use ""Nerve Growth Factor"" (NA) messengers. It does *not* block those same signals for dopamine (DA).
+*   **Perphenazine** acts mostly like it blocks dopamine (DA) messengers. It does *not* block Nerve Growth Factor as strongly.
+
+**So, what does this mean for you?**
+Because of these different chemical behaviors, the study showed that the medicine works in a very specific way:
+*   Since Clozapine affects ""Nerve Growth Factor"" messages so much, it can actually be quite strong in stopping symptoms and sedative (calming) effects.
+*   Since Perphenazine mainly hits dopamine messages, its therapeutic effect is linked to how well that specific pathway functions.
+
+**The Conclusion:**
+Basically, while you could guess the medicine's chemical makeup, doctors proved that if we know how the drug actually affects the brain's electrical and chemical signals in real life (its biochemical action), we have a much stronger predictor of whether it will work well for you.
+
+**In one sentence:**
+It turns out that **what the medicine does inside your body matters more than its chemical shape**, because that determines exactly how it calms your mind and treats your symptoms."

@@ -1,0 +1,207 @@
+{
+  "seed": 42,
+  "plaba_filter": "abstracts with 100-250 words and a human adaptation",
+  "mtsamples_filter": "notes with 100-300 words",
+  "examples": [
+    {
+      "dataset": "PLABA",
+      "question": "55",
+      "id": "2270749",
+      "title": "Effect of high doses of essential fatty acids on the postviral fatigue syndrome"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "9",
+      "id": "32686966",
+      "title": "Clinical diagnosis and treatment of throat foreign bodies under video laryngoscopy"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "3",
+      "id": "27600582",
+      "title": "Updates in hyperkalemia: Outcomes and therapeutic strategies"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "64",
+      "id": "32032478",
+      "title": "Modifier genes in SCN1A-related epilepsy syndromes"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "23",
+      "id": "26835392",
+      "title": "Phenylketonuria: a review of current and future treatments"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "21",
+      "id": "28828685",
+      "title": "Modern diagnosis and treatment of hiatal hernias"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "19",
+      "id": "32651292",
+      "title": "Dopamine-responsive and dopamine-resistant resting tremor in Parkinson disease"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "11",
+      "id": "32654164",
+      "title": "Metabolic epilepsies amenable to ketogenic therapies: Indications, contraindications, and underlying mechanisms"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "63",
+      "id": "30464397",
+      "title": "Pharmacokinetic evaluation of a transdermal anastrozole-in-adhesive formulation"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "8",
+      "id": "33449568",
+      "title": "Oral Perphenazine 8 mg: A Low-Cost, Efficacious Antiemetic Option"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "58",
+      "id": "34962970",
+      "title": "Longitudinal dynamics of SARS-CoV-2-specific cellular and humoral immunity after natural infection or BNT162b2 vaccination"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "48",
+      "id": "34540426",
+      "title": "Secukinumab on Refractory Lupus Nephritis"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "8",
+      "id": "1000139",
+      "title": "Clozapine versus perphenazine: the value of the biochemical mode of action of neuroleptics in predicting their therapeutic activity"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "51",
+      "id": "62945",
+      "title": "Pancreatic islet-cell antibody as a marker for asymptomatic and latent diabetes and prediabetes"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "38",
+      "id": "30422492",
+      "title": "Wound Pressure Injury Management"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "3",
+      "id": "32518860",
+      "title": "Current Management of Hyperkalemia in Patients on Dialysis"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "3",
+      "id": "31268919",
+      "title": "Updates on medical management of hyperkalemia"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "8",
+      "id": "24242756",
+      "title": "Glioblastoma treatment using perphenazine to block the subventricular zone's tumor trophic functions"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "18",
+      "id": "19640342",
+      "title": "The controversy continues: nutritional management of the pregnancy complicated by diabetes"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "20",
+      "id": "10917403",
+      "title": "Weekly dosing of fluoxetine for the continuation phase of treatment of major depression: results of a placebo-controlled, randomized clinical trial"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "44",
+      "id": "28346013",
+      "title": "The physiology of blood loss and shock: New insights from a human laboratory model of hemorrhage"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "52",
+      "id": "25535777",
+      "title": "Detection of Turner Syndrome by quantitative PCR of SHOX and VAMP7 genes"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "3",
+      "id": "28806047",
+      "title": "Electrolytes: Potassium Disorders"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "49",
+      "id": "26692738",
+      "title": "A rare case of bilateral lower extremity edema due to low dose gabapentin therapy in a young male patient"
+    },
+    {
+      "dataset": "PLABA",
+      "question": "16",
+      "id": "1139040",
+      "title": "The effect of Hydrocortisone on the kinetics of normal human lymphocytes"
+    },
+    {
+      "dataset": "MTSamples",
+      "id": "4027",
+      "title": "Acne - SOAP"
+    },
+    {
+      "dataset": "MTSamples",
+      "id": "770",
+      "title": "Gastrostomy"
+    },
+    {
+      "dataset": "MTSamples",
+      "id": "135",
+      "title": "Cystourethroscopy & Urethral Dilation"
+    },
+    {
+      "dataset": "MTSamples",
+      "id": "4934",
+      "title": "Bronchoscopy - Pediatric"
+    },
+    {
+      "dataset": "MTSamples",
+      "id": "1627",
+      "title": "Intensity-Modulated Radiation Therapy"
+    },
+    {
+      "dataset": "MTSamples",
+      "id": "1496",
+      "title": "Ultrasound - Pelvis"
+    },
+    {
+      "dataset": "MTSamples",
+      "id": "1399",
+      "title": "Gastric Bypass - Preop Eval"
+    },
+    {
+      "dataset": "MTSamples",
+      "id": "909",
+      "title": "Delivery Note - 6"
+    },
+    {
+      "dataset": "MTSamples",
+      "id": "4890",
+      "title": "Cardiology Progress Note"
+    },
+    {
+      "dataset": "MTSamples",
+      "id": "692",
+      "title": "Inguinal Hernia Repair - 1"
+    }
+  ]
+}

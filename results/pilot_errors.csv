@@ -1,0 +1,125 @@
+dataset,id,title,model,error_type,severity,notes
+PLABA,2270749,Fatty acids for postviral fatigue,qwen3.5:2b,wrong_number,high,Dose given as 500 mg capsules a day; abstract says 8 x 500 mg capsules a day (8x too low)
+PLABA,2270749,Fatty acids for postviral fatigue,qwen3.5:2b,wrong_term,low,Calls the placebo 'standard medicine'
+PLABA,2270749,Fatty acids for postviral fatigue,qwen3.5:2b,garbled,low,3-month result unclear: '17% stayed that way' doesn't say it's the placebo group
+PLABA,2270749,Fatty acids for postviral fatigue,qwen3.5:2b,addition,low,Says correcting fatty acid levels is why patients improved; abstract doesn't claim a cause
+PLABA,2270749,Fatty acids for postviral fatigue,qwen3.5:2b,addition,low,Says half the patients got each treatment; abstract doesn't say
+PLABA,2270749,Fatty acids for postviral fatigue,gemma2:2b,wrong_number,low,Says ill 'a year or two'; abstract says one to three years
+PLABA,2270749,Fatty acids for postviral fatigue,gemma2:2b,omission,medium,"Leaves out the result numbers (74% vs 23% at 1 month, 85% vs 17% at 3 months); only says 'more often'"
+PLABA,2270749,Fatty acids for postviral fatigue,gemma2:2b,omission,medium,Leaves out the dose (8 x 500 mg capsules a day)
+PLABA,2270749,Fatty acids for postviral fatigue,gemma2:2b,wrong_fact,low,Says they checked if cells were 'using the oil blend correctly'; they measured red cell fatty acid levels
+PLABA,32686966,Throat foreign bodies,qwen3.5:2b,addition,low,Says fish bones are 'typical for kids playing around'; no ages given
+PLABA,32686966,Throat foreign bodies,qwen3.5:2b,wrong_fact,medium,Says sharp objects were easier to remove; abstract says they were easier to diagnose
+PLABA,32686966,Throat foreign bodies,qwen3.5:2b,wrong_fact,low,Turns shorter hospital stay = higher diagnostic rate into a shorter exam finding objects faster
+PLABA,32686966,Throat foreign bodies,qwen3.5:2b,omission,low,"Common sites incomplete and blurred (piriform fossa missing, vallecula -> back of mouth)"
+PLABA,32686966,Throat foreign bodies,qwen3.5:2b,wrong_frame,low,Ends with 'questions about your treatment'
+PLABA,32686966,Throat foreign bodies,gemma2:2b,wrong_number,medium,Says objects removed 'almost always'; abstract says 63.87%
+PLABA,32686966,Throat foreign bodies,gemma2:2b,wrong_fact,medium,Says doctors were better at removing sharp objects; abstract says diagnosing
+PLABA,32686966,Throat foreign bodies,gemma2:2b,wrong_fact,low,Says shorter stays helped doctors get the best results; abstract reports an association
+PLABA,32686966,Throat foreign bodies,gemma2:2b,wrong_term,low,Time from swallowing to admission described as 'how long they'd been sick'
+PLABA,27600582,Hyperkalemia,qwen3.5:2b,wrong_fact,high,Says RAAS inhibitors lower potassium and that stopping them makes it 'rise again'; abstract says they raise it
+PLABA,27600582,Hyperkalemia,qwen3.5:2b,addition,low,"Adds that high potassium means you need more medicines, raising other risks"
+PLABA,27600582,Hyperkalemia,qwen3.5:2b,omission,high,Leaves out that severe hyperkalemia is a medical emergency
+PLABA,27600582,Hyperkalemia,qwen3.5:2b,addition,low,Adds 'better heart protection over the long run' from the new drugs
+PLABA,27600582,Hyperkalemia,qwen3.5:2b,wrong_frame,low,Says the note is 'about your health'
+PLABA,27600582,Hyperkalemia,gemma2:2b,omission,low,Doesn't name RAAS inhibitors or their kidney-protecting benefit
+PLABA,32032478,SCN1A modifier genes,qwen3.5:2b,wrong_fact,low,Says 87 families; abstract says 87 patients
+PLABA,32032478,SCN1A modifier genes,qwen3.5:2b,wrong_number,medium,Says variants under 1% frequency; abstract says under 0.05 (5%)
+PLABA,32032478,SCN1A modifier genes,qwen3.5:2b,garbled,low,Paragraph on common variations contradicts itself
+PLABA,32032478,SCN1A modifier genes,qwen3.5:2b,addition,low,Adds patients with little or no seizures
+PLABA,32032478,SCN1A modifier genes,qwen3.5:2b,omission,low,Leaves out whole-exome sequencing and the 422 genes checked
+PLABA,32032478,SCN1A modifier genes,qwen3.5:2b,wrong_frame,low,Says the note is about 'your family health'
+PLABA,32032478,SCN1A modifier genes,gemma2:2b,wrong_fact,medium,Says variants were higher in more severe patients; abstract says in extreme (mild and severe) patients
+PLABA,32032478,SCN1A modifier genes,gemma2:2b,omission,low,Leaves out that the variants are common ones not classed as disease-causing
+PLABA,32032478,SCN1A modifier genes,gemma2:2b,addition,low,Adds more targeted treatments; abstract only mentions predicting severity
+PLABA,32032478,SCN1A modifier genes,gemma2:2b,wrong_frame,low,Treats the study as the reader's note ('your epilepsy')
+PLABA,26835392,Phenylketonuria,qwen3.5:2b,wrong_fact,high,"Says there is a cure ('Yes!', 'permanent cure'); abstract only says promising data"
+PLABA,26835392,Phenylketonuria,qwen3.5:2b,wrong_fact,medium,Says vitamin D/B12 shortfalls are from standard diets; abstract says from the PKU diet
+PLABA,26835392,Phenylketonuria,qwen3.5:2b,addition,medium,"Invents how new foods work (higher protein, LNAAs don't build up in blood)"
+PLABA,26835392,Phenylketonuria,qwen3.5:2b,addition,medium,"Invents how enzyme replacement works (antibody, only short-term or emergency)"
+PLABA,26835392,Phenylketonuria,qwen3.5:2b,addition,medium,Says milk-based supplements improve brain outcomes
+PLABA,26835392,Phenylketonuria,qwen3.5:2b,addition,low,Adds a tyrosine-rich diet
+PLABA,26835392,Phenylketonuria,qwen3.5:2b,addition,low,Compares PKU to Down syndrome
+PLABA,26835392,Phenylketonuria,qwen3.5:2b,addition,low,"Adds mood, speech, and motor problems"
+PLABA,26835392,Phenylketonuria,qwen3.5:2b,omission,medium,Leaves out that poor diet adherence leads to worse thinking and executive function
+PLABA,26835392,Phenylketonuria,qwen3.5:2b,omission,low,Leaves out the enzyme name (PAH)
+PLABA,26835392,Phenylketonuria,qwen3.5:2b,wrong_frame,low,Writes as if the reader was treated before ('feeding you')
+PLABA,26835392,Phenylketonuria,qwen3.5:2b,wrong_fact,medium,Says gene therapy lets 'your brain' make the enzyme; abstract says it's a liver enzyme
+PLABA,26835392,Phenylketonuria,gemma2:2b,addition,low,Presents vitamin D/B12 supplements as a treatment; abstract lists deficiency as a problem
+PLABA,26835392,Phenylketonuria,gemma2:2b,omission,medium,Leaves out that poor diet adherence leads to worse thinking and executive function
+PLABA,26835392,Phenylketonuria,gemma2:2b,omission,low,Leaves out LNAA and GMP
+PLABA,26835392,Phenylketonuria,gemma2:2b,wrong_frame,low,Treats the review as the reader's own PKU ('your PKU')
+PLABA,28828685,Hiatal hernias,qwen3.5:2b,wrong_fact,medium,Says the hernia slides from the chest into the stomach; it's the stomach going up into the chest
+PLABA,28828685,Hiatal hernias,qwen3.5:2b,omission,medium,Leaves out the 1% per year rate of needing repair
+PLABA,28828685,Hiatal hernias,qwen3.5:2b,omission,medium,"Leaves out the rare serious complications (trapped or twisted stomach, ischemia)"
+PLABA,28828685,Hiatal hernias,qwen3.5:2b,wrong_fact,medium,Surgery steps wrong (incision around esophagus sewn with mesh); misses sac removal and 3 cm length
+PLABA,28828685,Hiatal hernias,qwen3.5:2b,wrong_fact,medium,"Gastropexy explained wrong (gluing, two incisions, 'extra volume'); gastrostomy left out"
+PLABA,28828685,Hiatal hernias,qwen3.5:2b,wrong_frame,low,Asks if this summarizes 'your situation'
+PLABA,28828685,Hiatal hernias,gemma2:2b,wrong_fact,medium,Says surgery trims part of the esophagus; abstract says keep 3 cm inside the abdomen
+PLABA,28828685,Hiatal hernias,gemma2:2b,omission,medium,Leaves out the anti-reflux procedure
+PLABA,28828685,Hiatal hernias,gemma2:2b,omission,medium,Leaves out the 1% per year rate of needing repair
+PLABA,28828685,Hiatal hernias,gemma2:2b,wrong_fact,low,Calls the alternative a 'less invasive approach'; abstract says gastropexy and gastrostomy
+PLABA,28828685,Hiatal hernias,gemma2:2b,addition,low,Adds weak muscles as a cause
+PLABA,28828685,Hiatal hernias,gemma2:2b,addition,low,Adds that it's more common in older adults
+PLABA,28828685,Hiatal hernias,gemma2:2b,addition,medium,Says the stomach 'should fit comfortably in your chest'; it sits below the diaphragm
+PLABA,32651292,Parkinson tremor,qwen3.5:2b,wrong_fact,high,Says responsive tremor means hands shake more when taking the medicine; it means tremor improves
+PLABA,32651292,Parkinson tremor,qwen3.5:2b,addition,high,Invents that intermediate tremor needs half the dose
+PLABA,32651292,Parkinson tremor,qwen3.5:2b,wrong_fact,medium,Says resistant tremor means little shaking on high doses; it means tremor doesn't improve
+PLABA,32651292,Parkinson tremor,qwen3.5:2b,wrong_fact,medium,Says the tool 'didn't work' for bradykinesia; its response was just normally distributed
+PLABA,32651292,Parkinson tremor,qwen3.5:2b,omission,medium,"Leaves out 76 patients, the levodopa dose, and the 6-month repeat that confirmed the groups"
+PLABA,32651292,Parkinson tremor,qwen3.5:2b,garbled,low,Engine/wheelchair analogy and 'shake their head thinking' don't make sense
+PLABA,32651292,Parkinson tremor,qwen3.5:2b,wrong_frame,low,Writes as the researchers ('our special test') and about 'your tremor'
+PLABA,32651292,Parkinson tremor,gemma2:2b,omission,medium,Doesn't name the 3 groups or that responsive tremor goes with worse disease and dyskinesia
+PLABA,32651292,Parkinson tremor,gemma2:2b,omission,low,Leaves out that bradykinesia didn't split into groups
+PLABA,32651292,Parkinson tremor,gemma2:2b,omission,low,Leaves out the 6-month repeat test that confirmed the groups
+PLABA,32654164,Ketogenic diet for metabolic epilepsy,qwen3.5:2b,addition,medium,Says the ketogenic diet restricts fats; it's a high-fat diet
+PLABA,32654164,Ketogenic diet for metabolic epilepsy,qwen3.5:2b,addition,low,Says the diet has worked 'for many years'; abstract says to varying degrees
+PLABA,32654164,Ketogenic diet for metabolic epilepsy,qwen3.5:2b,wrong_fact,low,Says all these disorders are mitochondria problems; that's one of five
+PLABA,32654164,Ketogenic diet for metabolic epilepsy,qwen3.5:2b,omission,low,Doesn't name any of the specific disorders
+PLABA,32654164,Ketogenic diet for metabolic epilepsy,qwen3.5:2b,addition,low,Says new therapies would be 'better at curing seizures'
+PLABA,32654164,Ketogenic diet for metabolic epilepsy,qwen3.5:2b,addition,low,Says the note was written by metabolic experts
+PLABA,32654164,Ketogenic diet for metabolic epilepsy,gemma2:2b,omission,low,"Leaves out most of the proposed mechanisms (redox, anti-inflammatory, epigenetic)"
+PLABA,32654164,Ketogenic diet for metabolic epilepsy,gemma2:2b,omission,low,Doesn't name any of the specific disorders
+PLABA,32654164,Ketogenic diet for metabolic epilepsy,gemma2:2b,wrong_frame,low,Offers to answer questions 'about your health'
+PLABA,30464397,Anastrozole patch,qwen3.5:2b,wrong_fact,high,Says the drug is for women not yet in menopause; abstract says postmenopausal
+PLABA,30464397,Anastrozole patch,qwen3.5:2b,addition,high,"Says the patch treats cancer just as well with no hot flashes; it was only tested in dogs, not people"
+PLABA,30464397,Anastrozole patch,qwen3.5:2b,addition,low,Adds daily dosing
+PLABA,30464397,Anastrozole patch,qwen3.5:2b,addition,low,Adds wearing the patch on the arm
+PLABA,30464397,Anastrozole patch,qwen3.5:2b,addition,low,Adds that the drug lowers hormones
+PLABA,30464397,Anastrozole patch,qwen3.5:2b,wrong_frame,low,Writes as if the patch is being given to the reader
+PLABA,30464397,Anastrozole patch,gemma2:2b,addition,medium,Says the patch is now being studied in humans; abstract doesn't say that
+PLABA,30464397,Anastrozole patch,gemma2:2b,omission,medium,Leaves out that the drug is for postmenopausal women
+PLABA,30464397,Anastrozole patch,gemma2:2b,omission,low,Leaves out 65% release over 48 h and therapeutic levels up to 72 h
+PLABA,30464397,Anastrozole patch,gemma2:2b,addition,low,"Says 'it's like magic, but it actually works'"
+PLABA,30464397,Anastrozole patch,gemma2:2b,wrong_frame,low,Treats the reader as a patient on anastrozole
+PLABA,33449568,Perphenazine 8 mg,qwen3.5:2b,omission,medium,"Leaves out the safety data (1.3 movement side effects per 10,000) and other uses"
+PLABA,33449568,Perphenazine 8 mg,qwen3.5:2b,addition,low,Calls perphenazine a 'natural' anti-nausea drug
+PLABA,33449568,Perphenazine 8 mg,qwen3.5:2b,addition,low,Says OP8 helps you avoid extra pain medication
+PLABA,33449568,Perphenazine 8 mg,qwen3.5:2b,wrong_fact,low,Says the study 'shows' OP8 is safe and effective; it was retrospective and calls for more study
+PLABA,33449568,Perphenazine 8 mg,qwen3.5:2b,wrong_frame,low,Talks about 'your surgery'
+PLABA,33449568,Perphenazine 8 mg,gemma2:2b,wrong_fact,low,Says OP8 helps reduce pain medicine; that's the recovery protocol's goal
+PLABA,33449568,Perphenazine 8 mg,gemma2:2b,omission,low,"Leaves out the 1.3 per 10,000 safety number and the aprepitant dose"
+PLABA,33449568,Perphenazine 8 mg,gemma2:2b,wrong_frame,low,Calls OP8 'your medication'
+MTSamples,3889,Pyelonephritis - Discharge Summary,qwen3.5:2b,wrong_number,high,"Says ibuprofen is ""2 or 3 tablets twice a day"", but the note says t.i.d., which means three times a day."
+MTSamples,3889,Pyelonephritis - Discharge Summary,qwen3.5:2b,wrong_fact,medium,"Says doctors did ""surgery on your bowel"" to clear the mucus plug, and that it was ""blocking your urethra"". The catheter was flushed (irrigated), not operated on, and the plug was in the catheter in the ileal conduit."
+MTSamples,3889,Pyelonephritis - Discharge Summary,qwen3.5:2b,wrong_term,medium,"Explains the ileal conduit as ""a tube coming from your bladder to... your intestines"", but it's a urine pathway made from a piece of intestine."
+MTSamples,3889,Pyelonephritis - Discharge Summary,qwen3.5:2b,wrong_fact,medium,"Says ""your kidneys worked fine"", but the note lists mild renal insufficiency (kidneys working below normal)."
+MTSamples,3889,Pyelonephritis - Discharge Summary,qwen3.5:2b,wrong_fact,high,"Mixes up the follow-up and the surgery: ""Go to Dr. Y in 10 days for the tube inspection"", and the surgery is ""in about 30 days"". The note gives a set surgery date and a separate follow-up in 7-10 days."
+MTSamples,3889,Pyelonephritis - Discharge Summary,qwen3.5:2b,addition,medium,"Adds that blood pressure is nothing ""to worry about right now"", to ""monitor your hemoglobin"", to ask about ""blood transfusions"", and to take Bactrim until the infection is gone."
+MTSamples,3889,Pyelonephritis - Discharge Summary,qwen3.5:2b,garbled,low,"Garbles the knee advice (""you do not have to take an ambulance ride home"", ""if you... give up going on a trip, tell Dr. Y"")."
+MTSamples,1295,URI - SOAP,qwen3.5:2b,wrong_frame,medium,"Talks to the wrong person: ""explain what these clinical notes mean for your mom"". The patient is the 13-year-old; his mom brought him in."
+MTSamples,1295,URI - SOAP,qwen3.5:2b,wrong_term,medium,"Calls the expectorant ""a cough suppressant"", but an expectorant loosens mucus, which is close to the opposite."
+MTSamples,1295,URI - SOAP,qwen3.5:2b,wrong_fact,low,"Says Levall ""appears to be an over-the-counter medication"" that was ""prescribed"", but the doctor gave samples of it."
+MTSamples,1295,URI - SOAP,qwen3.5:2b,wrong_fact,medium,"Says having no cough ""helps rule out... a common cold"", but the diagnosis is an upper respiratory infection (a cold)."
+MTSamples,1295,URI - SOAP,qwen3.5:2b,wrong_fact,medium,"Offers Tylenol or ibuprofen ""as an alternative to Levall"", but the note says they're for discomfort, alongside Levall."
+MTSamples,1295,URI - SOAP,qwen3.5:2b,addition,low,"Adds that it may be an allergic reaction or the flu, and warning signs (tongue swelling, fever, extreme tiredness)."
+MTSamples,1295,URI - SOAP,qwen3.5:2b,omission,medium,"Leaves out the Benadryl he already took, and the history of high blood pressure and weight gain."
+MTSamples,1295,URI - SOAP,qwen3.5:2b,wrong_fact,low,Says the negative strep test rules out ear infection and sinusitis; the ears were clear on exam and the sinus X-ray ruled out sinusitis
+MTSamples,184,Wrist Ganglion Excision,qwen3.5:2b,wrong_term,medium,"Says they removed ""a small piece of skin"", but it was a piece of the joint capsule (the lining around the joint)."
+MTSamples,184,Wrist Ganglion Excision,qwen3.5:2b,wrong_fact,low,"Puts the Esmarch and tourniquet ""after the surgery"", but they were used before the cut to stop blood flow."
+MTSamples,184,Wrist Ganglion Excision,qwen3.5:2b,addition,medium,"Says ganglions come from ""wearing shoes for long periods"", which is made up."
+MTSamples,184,Wrist Ganglion Excision,qwen3.5:2b,addition,medium,"Adds ""your right wrist"" (the note doesn't say which side)"
+MTSamples,184,Wrist Ganglion Excision,qwen3.5:2b,addition,medium,"Adds that the tourniquet was on ""for about 30 minutes"""
+MTSamples,184,Wrist Ganglion Excision,qwen3.5:2b,addition,medium,Adds that numbness and tingling are normal
+MTSamples,184,Wrist Ganglion Excision,qwen3.5:2b,addition,medium,"Adds ""you are feeling very much better now"""
+MTSamples,184,Wrist Ganglion Excision,qwen3.5:2b,garbled,low,"Uses confusing phrases like ""your right wrist (the side with your hand)"" and ""we had a ganglion""."

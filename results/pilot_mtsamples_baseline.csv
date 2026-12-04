@@ -1,0 +1,86 @@
+dataset,id,title,model,seconds,notes,output
+MTSamples,3889,Pyelonephritis - Discharge Summary,qwen3.5:2b,22.47,"Says ibuprofen is ""2 or 3 tablets twice a day"", but the note says t.i.d., which means three times a day. | Says doctors did ""surgery on your bowel"" to clear the mucus plug, and that it was ""blocking your urethra"". The catheter was flushed (irrigated), not operated on, and the plug was in the catheter in the ileal conduit. | Explains the ileal conduit as ""a tube coming from your bladder to... your intestines"", but it's a urine pathway made from a piece of intestine. | Says ""your kidneys worked fine"", but the note lists mild renal insufficiency (kidneys working below normal). | Mixes up the follow-up and the surgery: ""Go to Dr. Y in 10 days for the tube inspection"", and the surgery is ""in about 30 days"". The note gives a set surgery date and a separate follow-up in 7-10 days. | Adds that blood pressure is nothing ""to worry about right now"", to ""monitor your hemoglobin"", to ask about ""blood transfusions"", and to take Bactrim until the infection is gone. | Garbles the knee advice (""you do not have to take an ambulance ride home"", ""if you... give up going on a trip, tell Dr. Y"").","Here is a plain-language explanation of your medical notes, broken down by topic:
+
+### **1. What is wrong with you right now?**
+Your doctor has diagnosed you with a few conditions that happened together. Here are the simple terms for each diagnosis and what it likely means:
+*   **Pyelonephritis:** This is an infection in your kidneys. It started because bacteria (specifically *Klebsiella*) were growing in the urine. Since there was a tube coming from your bladder to a specific part of your intestines called an ""ileal conduit,"" it seems like there may have been some thick build-up of mucus inside that tube (in the Foley), which let this bacteria enter and cause the infection.
+*   **Hypertension:** Your blood pressure is currently high. You likely had this before or recently, but you do not need to worry about it right now.
+*   **Anemia:** This is a condition where your body doesn't have enough healthy red blood cells. You've mentioned this has been happening for over a year, so it is chronic. While the other things I'm treating now might help boost your energy and reduce blood loss, this takes a long time to fix.
+
+### **2. What happened during your hospital stay?**
+*   **The Infection:** We treated the kidney infection with IV antibiotics because of how hard the bacteria were hiding.
+*   **The Surgery:** After you improved (got better), doctors performed surgery on your bowel to clean out the thick mucus plug in your urine tube. This was done because it was blocking your urethra.
+*   **The Antibiotics:** You were treated with pills containing **Bactrim** (which is a combination of sulfamethoxazole and trimethoprim). The good news is:
+    *   Your symptoms got better quickly after the antibiotics.
+    *   Your kidneys worked fine, and you are no longer sick with the infection.
+*   **The Plan:** You were scheduled to have another surgery in about 30 days to check your tubes again or clean them up further.
+*   **Follow-up:** Make sure you call Dr. Y at home in ten days so they can see if everything is still healthy.
+
+### **3. The other symptoms you mentioned**
+You also had a knee injury complaint while waiting for the surgery:
+*   **The Injury:** It sounds like you had sudden, sharp pain on one side of your right leg (the patellar tendon area) with no swelling in the joint itself.
+*   **The Diagnosis:** Your doctors did not believe it was an ""intraarticular"" injury (which would mean inside the knee joint). Based on the pattern of the pain and lack of swelling, they think this is just tenderness or perhaps a minor muscle strain, rather than a serious break or torn ligament.
+*   **The Advice:** Because the doctors were not sure, you do not have to take an ambulance ride home immediately. Instead, they told you it was okay for you to take over-the-counter **Ibuprofen** (about 2 or 3 tablets twice a day) to help reduce pain and swelling.
+
+### **Summary Checklist for Next Steps:**
+1.  **Antibiotics:** Continue taking your Bactrim daily until the infection is fully resolved. Do not stop early.
+2.  **Pain Medicine:** Take the Ibuprofen as advised to manage the knee pain you felt.
+3.  **Surgery Appointment:** Go to Dr. Y in 10 days for the tube inspection.
+4.  **Knee Care:** Monitor your knee pain and swelling. If it gets worse or if you feel a sudden sharp ""pop"" or give up going on a trip, tell Dr. Y immediately at home before the appointment, as they will likely take you to the hospital in that case.
+5.  **Blood Count:** Since you have anemia, monitor your hemoglobin levels closely. Ask your doctor if you should be getting blood transfusions anytime soon.
+
+*Disclaimer: I am an AI assistant, not a doctor. This explanation is for educational purposes only and does not replace the advice of your treating physicians.*"
+MTSamples,1295,URI - SOAP,qwen3.5:2b,19.74,"Talks to the wrong person: ""explain what these clinical notes mean for your mom"". The patient is the 13-year-old; his mom brought him in. | Calls the expectorant ""a cough suppressant"", but an expectorant loosens mucus, which is close to the opposite. | Says Levall ""appears to be an over-the-counter medication"" that was ""prescribed"", but the doctor gave samples of it. | Says having no cough ""helps rule out... a common cold"", but the diagnosis is an upper respiratory infection (a cold). | Offers Tylenol or ibuprofen ""as an alternative to Levall"", but the note says they're for discomfort, alongside Levall. | Adds that it may be an allergic reaction or the flu, and warning signs (tongue swelling, fever, extreme tiredness). | Leaves out the Benadryl he already took, and the history of high blood pressure and weight gain.","Hi! I'd be happy to explain what these clinical notes mean for your mom in simple terms. This note is a summary of her visit today from a doctor, written in the jargon used by health professionals. Let's break it down line by line:
+
+**The Main Issue:**
+Your mom brought her 13-year-old son in because he has a sore throat that started overnight. The biggest physical signs are that his eyes are very puffy (swollen), he feels very run down or tired, and his voice sounds hoarse. He wasn't coughing, but there was some discharge seen behind his throat.
+
+**Why he feels sick:**
+*   **No Bacteria:** The doctor tested this, and the Strep test came back negative. This is important because it means a severe ""strep throat"" or ear infection caused by bacteria like *Streptococcus pyogenes* is **not** present. It also rules out sinusitis (sinus infection).
+*   **No Cough:** The note specifically says he has no cough, which helps rule out conditions like a common cold with severe congestion or other infectious causes that usually present with it.
+
+**What likely happened:**
+It sounds like he may have caught something viral (like the flu, rhinovirus, or some cold virus) recently, or perhaps developed a mild allergic reaction to something just yesterday. The sudden onset of puffy eyes and a sore throat without coughing is often associated with upper respiratory infections that start with congestion but don't progress fully into other symptoms. His ""runny"" voice could be due to inflammation (which happens when there is fluid) or dehydration, though he is still eating and drinking well.
+
+**What was done:**
+*   **Tests:** The doctor performed a throat swab for bacteria (negative) and checked his sinuses with an X-ray (also negative). These tests confirmed there are no serious bacterial infections present right now.
+*   **Treatment Plan:** Because the tests didn't show a serious bacterial infection, the doctor decided **not** to give antibiotics. Instead, he is treating it as a ""minor illness"" or viral congestion.
+    *   He prescribed **Levall**, which appears to be an over-the-counter medication designed to clear nasal congestion.
+    *   He also mentioned using an expectorant (a cough suppressant) if needed, though his note notes he has no coughing.
+    *   He is encouraged to drink plenty of fluids and rest.
+
+**How you can help:**
+*   **Stay hydrated.** Since your son feels ""run down,"" drinking water will help him feel better.
+*   **Medication:** As the note suggests, let's see if he responds to the congestion medication (Levall). If he gets a fever back or becomes more uncomfortable, please call him again for Tylenol (Acetaminophen) or Ibuprofen (as an alternative to Levall, though Tylenol is often preferred for kids/young adults with no stomach issues).
+*   **Rest:** He needs plenty of rest.
+
+**When to worry (Red Flags):**
+Even though the tests are normal and he feels okay right now, you should be aware that ""run down"" and a sore throat can sometimes signal something serious if accompanied by:
+*   Difficulty breathing or breathing in short gasps.
+*   A severe, persistent fever that doesn't go down.
+*   Swelling of the tongue or soft palate (the roof of the mouth).
+*   Lethargy (extreme tiredness that makes walking hard to the point of fainting).
+
+**Bottom Line:**
+Your son seems to have caught a mild viral infection causing sore throat and congestion. He has not had any bacteria or severe sinus infections, so he is likely safe to go home with observation for now. However, please monitor him closely. If he gets worse, feels much more confused or extremely lethargic, or develops a new fever that doesn't come down, do call the doctor again.
+
+*Disclaimer: I am an AI assistant providing information based on this text. This explanation is not a substitute for professional medical advice, diagnosis, or treatment.*"
+MTSamples,184,Wrist Ganglion Excision,qwen3.5:2b,10.98,"Says they removed ""a small piece of skin"", but it was a piece of the joint capsule (the lining around the joint). | Puts the Esmarch and tourniquet ""after the surgery"", but they were used before the cut to stop blood flow. | Says ganglions come from ""wearing shoes for long periods"", which is made up. | Adds ""your right wrist"" (the note doesn't say which side), that the tourniquet was on ""for about 30 minutes"", that numbness and tingling are normal, and ""you are feeling very much better now"". | Uses confusing phrases like ""your right wrist (the side with your hand)"" and ""we had a ganglion"".","Good afternoon! I'm here to help you understand what happened during your surgery. You can ask me anything if you have more questions later.
+
+Here is a simple explanation of your preoperative and postoperative notes:
+
+**Before Your Surgery**
+First, we put you under **general anesthesia**, which means you likely didn't even remember the experience while having your arm numbed. Before starting, you were given **antibiotics** to help prevent infection. Because of the number of nerves nearby in that area, it's common for patients to feel some numbness or tingling after surgery; this is completely normal and will go away on its own.
+
+**What We Did**
+We focused on your right wrist (the side with your hand). Specifically, we had a **ganglion**, which is a small fluid-filled lump that often forms under the skin of the wrist due to arthritis or irritation from wearing shoes for long periods.
+
+The procedure involved making an incision directly over the lump to remove it along with its stalk. Additionally, doctors removed a small piece of skin (about 1 square centimeter) around where the ganglion was attached to prevent this lump from forming a ""one-way valve,"" which would let fluid get trapped behind it and grow larger. This step is very important to make sure your wrist stays healthy long-term.
+
+**After the Surgery**
+We placed a special compression wrap (called an Esmarch) on your arm and put you in a tourniquet—a tight band around your arm for about 30 minutes—to stop blood flow temporarily so we could see everything clearly. After the surgery, we washed the area with soap and water, covered it with a sterile dressing, applied splints (bandages) to protect the area, and injected pain relief medicine called **Marcaine with epinephrine**.
+
+You were sent straight to your recovery room feeling well. We took a few moments to check that everything was done correctly and that you weren't experiencing any issues. You are feeling very much better now!
+
+***
+**In short:** Your wrist ganglion is removed, the surrounding skin is slightly resected to keep it from growing back, pain relief is given, and your arm is bandaged while you recover. You were doing great throughout the process. Please feel free to ask me anything else about your care after this visit!"
