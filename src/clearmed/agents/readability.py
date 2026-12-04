@@ -47,6 +47,14 @@ PROMPTS: dict[str, str] = {
     ),
 }
 DEFAULT_VERSION = "v1"
+
+# Added to any version's prompt when the pipeline passes glossary definitions (M2 retrieval).
+GLOSSARY_RULE = (
+    "\nA GLOSSARY of plain meanings is given after the DRAFT. When a GLOSSARY term (or one of its "
+    "aliases) appears in the DRAFT, keep the term and add its plain meaning in parentheses the first "
+    "time it appears, using the GLOSSARY wording in everyday words. Use only these meanings for these "
+    "terms. Do not add GLOSSARY terms that are not in the DRAFT."
+)
 PROMPT = PROMPTS[DEFAULT_VERSION]  # kept for anything that imported PROMPT before
 
 
@@ -62,15 +70,32 @@ class PolishResult(TypedDict):
     before: dict           # readability_scores(draft)
     after: dict            # readability_scores(output)
     numbers_kept: float | None
+    used_definitions: bool  # True = glossary definitions were given to the model
 
 
-def polish(draft: str, model: str = DEFAULT_MODEL, version: str = DEFAULT_VERSION) -> str:
-    """Return the final, grade-level-targeted version of `draft` (what the pipeline calls)."""
-    return call_model(PROMPTS[version], f"DRAFT:\n{draft}", model=model)  # dont change, for free / local ollama models to avoid api keys
+def build_messages(draft: str, version: str = DEFAULT_VERSION, definitions: str = "") -> tuple[str, str]:
+    """(system prompt, user message). With definitions, adds GLOSSARY_RULE + a GLOSSARY block."""
+    system = PROMPTS[version]
+    user = f"DRAFT:\n{draft}"
+    if definitions.strip():
+        system += GLOSSARY_RULE
+        user += f"\n\nGLOSSARY:\n{definitions.strip()}"
+    return system, user
+
+
+def polish(draft: str, model: str = DEFAULT_MODEL, version: str = DEFAULT_VERSION,
+           definitions: str = "") -> str:
+    """Return the final, grade-level-targeted version of `draft` (what the pipeline calls).
+
+    definitions: the glossary entries M2's retrieval found for this note ("term (aliases): meaning",
+    one per line). Passing them makes Readability explain terms the same way the Simplifier did.
+    """
+    system, user = build_messages(draft, version, definitions)
+    return call_model(system, user, model=model)  # dont change, for free / local ollama models to avoid api keys
 
 
 def polish_structured(draft: str, model: str = DEFAULT_MODEL, version: str = DEFAULT_VERSION,
-                      skip_if_readable: bool = False) -> PolishResult:
+                      skip_if_readable: bool = False, definitions: str = "") -> PolishResult:
     """polish() plus a structured log: prompt version, before/after scores, numbers kept, time.
 
     skip_if_readable=True measures first and leaves drafts already at FK <= 8 untouched
@@ -81,9 +106,10 @@ def polish_structured(draft: str, model: str = DEFAULT_MODEL, version: str = DEF
     if skip_if_readable and before["flesch_kincaid_grade"] <= TARGET_GRADE:
         output, skipped = draft, True
     else:
-        output, skipped = polish(draft, model=model, version=version), False
+        output, skipped = polish(draft, model=model, version=version, definitions=definitions), False
     return PolishResult(
-        version=version, model=model, prompt=PROMPTS[version], skipped=skipped,
+        version=version, model=model, prompt=build_messages(draft, version, definitions)[0], skipped=skipped,
         seconds=round(time.time() - start, 2), draft=draft, output=output,
         before=before, after=readability_scores(output), numbers_kept=numbers_kept(draft, output),
+        used_definitions=bool(definitions.strip()),
     )

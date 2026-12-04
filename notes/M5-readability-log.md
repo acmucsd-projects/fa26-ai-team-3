@@ -146,3 +146,31 @@ On real notes, the biggest fact loss happens **before** Readability runs. For ex
 - **M3 (Eric):** the Verifier now checks sentence by sentence (`find_unsupported`, `find_omission`, `merge_claims`) against a written rubric of what's a critical omission. His plan grades 10 M4 baseline outputs + 10 deliberately unfaithful drafts. **Proposal:** add my polished v1/v2/v3 outputs of the same 10 abstracts as a third group. That replaces my rough `numbers_kept` with a real faithfulness score, and answers "retry after the mistakes are quantified."
 - **Calibration note:** Eric's κ ranges 0.29–0.83 across seeds with n ≈ 11–14. Small samples swing a lot, which also applies to my n = 20 results.
 - **M4 (Ariv):** `baseline_errors.csv` is used above. `DEFAULT_MODEL` is now `qwen3.5:2b` (thinking off); my polish runs used `gemma2:2b`.
+
+## Readability reuses M2's glossary definitions (Dec 4)
+
+**Change:**
+- `pipeline.py` (`_readability`) now passes the definitions M2's retrieval found into `polish()`.
+- `readability.py` adds `GLOSSARY_RULE` + a `GLOSSARY:` block (`build_messages()`). The rule says: keep the term, add its plain meaning in parentheses the first time, and use only the glossary's meaning.
+- With no definitions, `polish()` is unchanged.
+
+**Experiment** (`week5/m5_definitions_check.py`): 13 of M4's 20 baseline outputs contain glossary terms (46 mentions). Each was polished twice with v1 on `qwen3.5:2b`, once without and once with definitions. Results in `results/m5_definitions_check.csv`.
+
+| | Without definitions | With definitions |
+|---|---|---|
+| Terms explained | 5 / 46 (11%) | **36 / 46 (78%)** |
+| Terms kept | 46 | 47 |
+| Real numbers kept | 83% | 94% |
+| Mean FK grade | 8.39 | 9.39 |
+| At grade 8 or below | 6 / 13 (46%) | 2 / 13 (15%) |
+| Mean words | 347 | 422 |
+
+**Thoughts:**
+- **Definitions work for their purpose:** explained terms went from 11% to 78%, the model used the glossary's meanings, and no facts were lost (numbers kept went up, not down).
+- **The cost is the formula grade:** about +1 FK grade and +75 words, so fewer outputs pass grade 8. This is the same FK limitation as on PLABA: explaining a term in parentheses makes sentences longer, and FK counts that as harder, even though the patient now understands more.
+- **Takeaway:** for terms that have to stay, "keep + explain" is better for patients than the FK pass rate suggests. This supports reporting readability separately from (and alongside) understanding/faithfulness, instead of optimizing FK alone.
+- **Caveats:**
+  - n = 13 outputs, one run, qwen only.
+  - "Explained" only detects the "term (meaning)" pattern; it doesn't check the meaning is right.
+  - Glossary definitions are still unverified (M2).
+  - One extra glossary term appeared once (47 vs 46), so the "don't add terms" rule mostly holds.
