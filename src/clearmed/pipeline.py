@@ -12,8 +12,10 @@ from __future__ import annotations
 
 from typing import TypedDict
 
+from . import checks
 from .agents import extractor, readability, refiner, simplifier, verifier
-from .retrieval import retrieve
+from .eval_harness import glossary_jargon, load_glossary
+from .retrieval import ensure_index, retrieve
 
 MAX_REFINE_PASSES = 2  # the ONLY loop in the system
 
@@ -25,7 +27,12 @@ class PipelineState(TypedDict, total=False):
     draft: str           # current patient-friendly draft
     verdict: str         # Verifier output
     refine_passes: int   # loop counter
-    final: str           # output: Readability result
+    final: str           # output: Readability result (or the draft, if the rewrite was rejected)
+    first_draft: str     # Simplifier output, before any refining
+    first_verdict: str   # first verdict, before any refining
+    readability_output: str  # what Readability wrote, even when rejected
+    readability_rejected: str  # why it was rejected, "" if kept
+    refine_rejected: int       # how many Refiner edits were thrown away
 
 
 def _extract(state: PipelineState) -> PipelineState:
@@ -39,7 +46,12 @@ def _simplify(state: PipelineState) -> PipelineState:
 
     # Otherwise, search our glossary.
     if not definitions:
-        matches = retrieve(state["atoms"], k=3)
+        ensure_index()  # builds the glossary search index the first time
+        # Rank the glossary, then keep only terms the note really uses. Unfiltered matches ended up
+        # in drafts as facts about the patient.
+        used = tuple(glossary_jargon(state["source"])["terms"])
+        ranked = retrieve(state["atoms"], k=len(load_glossary()))
+        matches = [m for m in ranked if m.startswith(tuple(f"{t}{end}" for t in used for end in (":", " (")))] if used else []
         definitions = "\n".join(matches)
 
     # Pass the definitions to the Simplifier Agent.
@@ -51,23 +63,41 @@ def _simplify(state: PipelineState) -> PipelineState:
 
     return {
         "draft": draft,
+        "first_draft": draft,
         "definitions": definitions,
         "refine_passes": 0
     }
 
 
 def _verify(state: PipelineState) -> PipelineState:
-    return {"verdict": verifier.verify(state["draft"], state["atoms"])}
+    # The original note goes in with the atoms, so a fact the Extractor lost can still be checked.
+    facts = f"ORIGINAL NOTE:\n{state['source']}\n\nEXTRACTED FACTS:\n{state['atoms']}"
+    verdict = verifier.verify(state["draft"], facts)
+    verdict = checks.add_to_verdict(verdict, state["source"], state["draft"])
+    out = {"verdict": verdict}
+    if not state.get("refine_passes", 0):
+        out["first_verdict"] = verdict
+    return out
 
 
 def _refine(state: PipelineState) -> PipelineState:
-    draft = refiner.refine(state["draft"], state["verdict"])
-    return {"draft": draft, "refine_passes": state.get("refine_passes", 0) + 1}
+    draft = refiner.refine(state["draft"], state["verdict"], atoms=state["source"])
+    out = {"refine_passes": state.get("refine_passes", 0) + 1}
+    if checks.refine_problem(state["source"], state["draft"], draft):
+        out["refine_rejected"] = state.get("refine_rejected", 0) + 1
+    else:
+        out["draft"] = draft
+    return out
 
 
 def _readability(state: PipelineState) -> PipelineState:
     # Reuse the glossary definitions M2 retrieved for the Simplifier, so terms are explained consistently.
-    return {"final": readability.polish(state["draft"], definitions=state.get("definitions", ""))}
+    draft = state["draft"]
+    polished = readability.polish(draft, definitions=state.get("definitions", ""))
+    # Nothing verifies this step, so reject a rewrite that changes numbers or tacks on a section.
+    problem = checks.rewrite_problem(draft, polished)
+    return {"final": draft if problem else polished,
+            "readability_output": polished, "readability_rejected": problem}
 
 
 def _route_after_verify(state: PipelineState) -> str:

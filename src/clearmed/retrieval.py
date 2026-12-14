@@ -1,13 +1,17 @@
+import json
 from pathlib import Path
 
 import chromadb
 from chromadb.utils import embedding_functions
+
+from .glossary import format_glossary_document
 
 PERSIST_DIR = "data/chroma"
 COLLECTION = "medlineplus_glossary"
 MODEL_NAME = "all-MiniLM-L6-v2"
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
+GLOSSARY_PATH = PROJECT_ROOT / "data/m2/m2-glossary.json"
 
 
 def _embedding_function():
@@ -42,6 +46,23 @@ def build_index(docs: list[str]) -> None:
         ids=[f"glossary-{i}" for i in range(len(docs))],
         documents=docs
     )
+
+def ensure_index() -> None:
+    """Build the search index from data/m2/m2-glossary.json if it is missing or out of date.
+
+    The index (data/chroma) is a generated copy. The glossary JSON is only read, never changed.
+    """
+    glossary = json.loads(GLOSSARY_PATH.read_text(encoding="utf-8"))
+    docs = [format_glossary_document(entry) for entry in glossary]
+
+    client = chromadb.PersistentClient(path=str(PROJECT_ROOT / PERSIST_DIR))
+    names = {c if isinstance(c, str) else c.name for c in client.list_collections()}
+    if COLLECTION in names:
+        stored = client.get_collection(name=COLLECTION, embedding_function=_embedding_function())
+        if sorted(stored.get()["documents"]) == sorted(docs):
+            return
+    build_index(docs)
+
 
 # Searches that database to find the most relevant medical definition
 def retrieve(query: str, k: int = 3) -> list[str]:

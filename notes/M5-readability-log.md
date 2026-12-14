@@ -1,7 +1,7 @@
 # M5 Readability log (Laura)
 
 Gold set: **not used** anywhere below. Data = M4's 20 PLABA baseline outputs (`results/baseline_log.csv`),
-the PLABA test split (`data/plaba_test.csv`) and 3 MTSamples notes.
+the PLABA test split (`data/plaba/test.csv`) and 3 MTSamples notes.
 Reproduce everything (no model calls, a few seconds): `python week5/m5_week5_analysis.py`
 
 ## What I worked on this week

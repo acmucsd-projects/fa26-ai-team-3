@@ -58,7 +58,7 @@ summary = scores.groupby("version").agg(
 print(summary.to_string())
 
 # ── Is FK <= 8 realistic for PLABA? (all human rewrites in the test split) ─────
-plaba = pd.read_csv("data/plaba_test.csv").drop_duplicates("pmid")
+plaba = pd.read_csv("data/plaba/test.csv").drop_duplicates("pmid")
 _, tech = readability_report(plaba.input_text.tolist())
 _, human = readability_report(plaba.target_text.tolist())
 human_fk = [readability_scores(t)["flesch_kincaid_grade"] for t in plaba.target_text]

@@ -11,8 +11,8 @@ We will attempt to rewrite that text in plain language a patient can actually fo
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt && pip install -e .
-ollama pull gemma2:2b          # free local model, no API key
-python -m clearmed.pipeline    # one successful local call
+ollama pull qwen3.5:2b         # free local model, no API key
+python scripts/run_pipeline.py --limit 1   # full pipeline on one clinical note
 python -m clearmed.eval_harness
 ```
 
