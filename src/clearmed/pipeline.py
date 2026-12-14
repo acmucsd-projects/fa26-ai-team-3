@@ -66,7 +66,8 @@ def _refine(state: PipelineState) -> PipelineState:
 
 
 def _readability(state: PipelineState) -> PipelineState:
-    return {"final": readability.polish(state["draft"])}
+    # Reuse the glossary definitions M2 retrieved for the Simplifier, so terms are explained consistently.
+    return {"final": readability.polish(state["draft"], definitions=state.get("definitions", ""))}
 
 
 def _route_after_verify(state: PipelineState) -> str:
