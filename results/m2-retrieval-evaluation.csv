@@ -1,0 +1,41 @@
+model,category,query,expected_term,rank_in_top_3,top_1_hit,top_3_hit,retrieved_1,retrieved_2,retrieved_3
+MiniLM,exact,Hyperkalemia,Hyperkalemia,1,1,1,Hyperkalemia,Potassium homeostasis,Hypertriglyceridemia
+MiniLM,exact,Creatinine,Creatinine,1,1,1,Creatinine,Membrane-stabilizing drugs,Reuptake inhibition
+MiniLM,exact,Thyroiditis,Thyroiditis,1,1,1,Thyroiditis,Graves' disease,Hyperthyroidism
+MiniLM,exact,Meniscus tear,Meniscus tear,1,1,1,Meniscus tear,Popliteal cysts,Intra-articular pathology
+MiniLM,synonym,high blood potassium,Hyperkalemia,1,1,1,Hyperkalemia,Potassium homeostasis,Hyperglycemia
+MiniLM,synonym,abnormal heart rhythm,Arrhythmias,1,1,1,Arrhythmias,Electrocardiographic changes,Hyperkalemia
+MiniLM,synonym,uncontrolled urine leakage,Urinary incontinence,1,1,1,Urinary incontinence,Stress urinary incontinence,Diabetic nephropathy
+MiniLM,synonym,too much sugar in the bloodstream,Hyperglycemia,1,1,1,Hyperglycemia,Impaired glucose homeostasis,Hypertriglyceridemia
+MiniLM,synonym,diabetes-related kidney disease,Diabetic nephropathy,1,1,1,Diabetic nephropathy,Hyperglycemia,IDDM
+MiniLM,synonym,blood sugar test after not eating,Fasting plasma glucose,1,1,1,Fasting plasma glucose,Impaired glucose homeostasis,Hyperglycemia
+MiniLM,synonym,overactive thyroid,Hyperthyroidism,1,1,1,Hyperthyroidism,Toxic multinodular goiter,Thyroiditis
+MiniLM,synonym,surgery to remove the thyroid gland,Thyroidectomy,1,1,1,Thyroidectomy,Thyroid-stimulating hormone,Toxic multinodular goiter
+MiniLM,synonym,fluid-filled swelling behind the knee,Popliteal cysts,1,1,1,Popliteal cysts,Rauschning and Lindgren criteria,Intra-articular pathology
+MiniLM,synonym,joint cartilage wearing down,Cartilage degeneration,1,1,1,Cartilage degeneration,Intra-articular pathology,Popliteal cysts
+MiniLM,synonym,high triglyceride levels,Hypertriglyceridemia,1,1,1,Hypertriglyceridemia,Hyperglycemia,Impaired glucose homeostasis
+MiniLM,abbreviation,SUI,Stress urinary incontinence,1,1,1,Stress urinary incontinence,Therapeutic trial,Side-effect profile
+MiniLM,abbreviation,IDDM,IDDM,1,1,1,IDDM,NIDDM,Stress urinary incontinence
+MiniLM,abbreviation,NIDDM,NIDDM,1,1,1,NIDDM,IDDM,Neisseria gonorrhoeae
+MiniLM,abbreviation,TSH,Thyroid-stimulating hormone,1,1,1,Thyroid-stimulating hormone,Hyperthyroidism,Thyroidectomy
+MiniLM,abbreviation,MRI,Magnetic resonance imaging,1,1,1,Magnetic resonance imaging,Intra-articular pathology,Radionuclide uptake
+MPNet,exact,Hyperkalemia,Hyperkalemia,1,1,1,Hyperkalemia,Potassium homeostasis,Hyperglycemia
+MPNet,exact,Creatinine,Creatinine,1,1,1,Creatinine,Norepinephrine,Membrane-stabilizing drugs
+MPNet,exact,Thyroiditis,Thyroiditis,1,1,1,Thyroiditis,Graves' disease,Hyperthyroidism
+MPNet,exact,Meniscus tear,Meniscus tear,1,1,1,Meniscus tear,Popliteal cysts,Cartilage degeneration
+MPNet,synonym,high blood potassium,Hyperkalemia,1,1,1,Hyperkalemia,Potassium homeostasis,Hyperglycemia
+MPNet,synonym,abnormal heart rhythm,Arrhythmias,1,1,1,Arrhythmias,Electrocardiographic changes,Pathophysiology
+MPNet,synonym,uncontrolled urine leakage,Urinary incontinence,1,1,1,Urinary incontinence,Stress urinary incontinence,Central neural control
+MPNet,synonym,too much sugar in the bloodstream,Hyperglycemia,1,1,1,Hyperglycemia,Impaired glucose homeostasis,Hypertriglyceridemia
+MPNet,synonym,diabetes-related kidney disease,Diabetic nephropathy,1,1,1,Diabetic nephropathy,Impaired glucose homeostasis,NIDDM
+MPNet,synonym,blood sugar test after not eating,Fasting plasma glucose,1,1,1,Fasting plasma glucose,Impaired glucose homeostasis,Hyperglycemia
+MPNet,synonym,overactive thyroid,Hyperthyroidism,1,1,1,Hyperthyroidism,Graves' disease,Thyroiditis
+MPNet,synonym,surgery to remove the thyroid gland,Thyroidectomy,1,1,1,Thyroidectomy,Thyroiditis,Hyperthyroidism
+MPNet,synonym,fluid-filled swelling behind the knee,Popliteal cysts,1,1,1,Popliteal cysts,Valvular opening,Intra-articular pathology
+MPNet,synonym,joint cartilage wearing down,Cartilage degeneration,1,1,1,Cartilage degeneration,Arthroscopic treatment,Intra-articular pathology
+MPNet,synonym,high triglyceride levels,Hypertriglyceridemia,1,1,1,Hypertriglyceridemia,Hyperglycemia,Impaired glucose homeostasis
+MPNet,abbreviation,SUI,Stress urinary incontinence,1,1,1,Stress urinary incontinence,Urinary incontinence,Pudendal somatic motor nucleus
+MPNet,abbreviation,IDDM,IDDM,1,1,1,IDDM,NIDDM,Intra-articular pathology
+MPNet,abbreviation,NIDDM,NIDDM,1,1,1,NIDDM,IDDM,Neisseria gonorrhoeae
+MPNet,abbreviation,TSH,Thyroid-stimulating hormone,1,1,1,Thyroid-stimulating hormone,Hyperthyroidism,Toxic multinodular goiter
+MPNet,abbreviation,MRI,Magnetic resonance imaging,1,1,1,Magnetic resonance imaging,Pudendal somatic motor nucleus,Radionuclide uptake

@@ -1,0 +1,24 @@
+[
+  {
+    "model": "MiniLM",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "glossary_entries": 50,
+    "queries": 20,
+    "k": 3,
+    "top_1_hits": 20,
+    "top_1_hit_rate": 100.0,
+    "top_3_hits": 20,
+    "top_3_hit_rate": 100.0
+  },
+  {
+    "model": "MPNet",
+    "embedding_model": "all-mpnet-base-v2",
+    "glossary_entries": 50,
+    "queries": 20,
+    "k": 3,
+    "top_1_hits": 20,
+    "top_1_hit_rate": 100.0,
+    "top_3_hits": 20,
+    "top_3_hit_rate": 100.0
+  }
+]

@@ -20,6 +20,7 @@ Large corpora are git-ignored — download them locally into this folder.
 ## Simplification corpora (the readability core)
 - **PLABA** — professional <-> plain-language pairs. https://osf.io/rnpmf/ (Attal et al.,
   *Scientific Data* 2023). **Research use — cite the paper, do not redistribute.** Gold pairs for the Simplifier.
+  Everyone uses the same folder: `data/plaba/data.json`, `data/plaba/train.csv`, `data/plaba/test.csv`.
 - **MTSamples** — ~5,000 de-identified transcribed reports. https://www.mtsamples.com/ (or Kaggle
   mirror). Source documents to simplify. De-identified — handle with care, don't re-post raw records.
 

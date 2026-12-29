@@ -1,352 +1,407 @@
 [
   {
     "term": "Peripheral nerves",
-    "definition": "nerves outside the brain and spinal cord",
-    "question_id": "1",
-    "pmid": "15902691",
+    "aliases": [],
+    "definition": "Nerves outside the brain and spinal cord that carry messages between the central nervous system and the rest of the body.",
     "review_status": "unverified"
   },
   {
-    "term": "Spasm",
-    "definition": "sudden, involuntary muscle contraction",
-    "question_id": "1",
-    "pmid": "15902691",
+    "term": "Muscle spasm",
+    "aliases": [
+      "spasm"
+    ],
+    "definition": "A sudden, involuntary tightening of a muscle or group of muscles.",
     "review_status": "unverified"
   },
   {
     "term": "Limited laboratory screen",
-    "definition": "a basic set of blood tests",
-    "question_id": "1",
-    "pmid": "15902691",
+    "aliases": [],
+    "definition": "A small set of laboratory tests ordered to check for certain possible health problems.",
     "review_status": "unverified"
   },
   {
-    "term": "Therapeutic trials",
-    "definition": "tests to see if a treatment works",
-    "question_id": "1",
-    "pmid": "15902691",
+    "term": "Therapeutic trial",
+    "aliases": [
+      "trial of treatment"
+    ],
+    "definition": "A trial of a treatment to see whether it helps a particular person or condition.",
     "review_status": "unverified"
   },
   {
     "term": "Side-effect profile",
-    "definition": "the list of possible side effects of a drug",
-    "question_id": "1",
-    "pmid": "15902691",
+    "aliases": [
+      "adverse-effect profile"
+    ],
+    "definition": "The kinds of unwanted effects a treatment may cause, including how often or how seriously they may occur.",
     "review_status": "unverified"
   },
   {
     "term": "Membrane-stabilizing drugs",
-    "definition": "medications that prevent nerve signals from causing muscle spasms",
-    "question_id": "1",
-    "pmid": "15902691",
+    "aliases": [],
+    "definition": "Medicines that affect the electrical activity of nerve or muscle cells. Some may be used to reduce muscle cramps, depending on the medicine.",
     "review_status": "unverified"
   },
   {
     "term": "Pathophysiology",
-    "definition": "the way a disease or condition affects the body",
-    "question_id": "1",
-    "pmid": "15902691",
+    "aliases": [
+      "disease mechanisms"
+    ],
+    "definition": "How a disease or health condition changes the normal way the body works.",
     "review_status": "unverified"
   },
   {
     "term": "Urinary incontinence",
-    "definition": "The inability to control your bladder.",
-    "question_id": "2",
-    "pmid": "15316838",
+    "aliases": [
+      "bladder leakage",
+      "loss of bladder control"
+    ],
+    "definition": "Unintentional leakage of urine because you cannot fully control when urine leaves the bladder.",
     "review_status": "unverified"
   },
   {
-    "term": "Stress urinary incontinence (SUI)",
-    "definition": "The most common type of bladder control issue in women.",
-    "question_id": "2",
-    "pmid": "15316838",
+    "term": "Stress urinary incontinence",
+    "aliases": [
+      "SUI",
+      "stress incontinence"
+    ],
+    "definition": "Urine leakage during activities that put pressure on the bladder, such as coughing, sneezing, laughing, or exercising.",
     "review_status": "unverified"
   },
   {
     "term": "Neurotransmitters",
-    "definition": "Chemical messengers that help control bladder function.",
-    "question_id": "2",
-    "pmid": "15316838",
+    "aliases": [
+      "chemical messengers"
+    ],
+    "definition": "Chemicals that nerve cells use to send signals to other cells.",
     "review_status": "unverified"
   },
   {
     "term": "Serotonin",
-    "definition": "A chemical messenger involved in controlling bladder function.",
-    "question_id": "2",
-    "pmid": "15316838",
+    "aliases": [
+      "5-hydroxytryptamine",
+      "5-HT"
+    ],
+    "definition": "A chemical messenger involved in mood, sleep, digestion, and other body functions.",
     "review_status": "unverified"
   },
   {
     "term": "Norepinephrine",
-    "definition": "Another chemical messenger involved in controlling bladder function.",
-    "question_id": "2",
-    "pmid": "15316838",
+    "aliases": [
+      "noradrenaline"
+    ],
+    "definition": "A chemical messenger and hormone involved in alertness, attention, and the body’s response to stress.",
     "review_status": "unverified"
   },
   {
     "term": "Pudendal somatic motor nucleus",
-    "definition": "A specific part of the spinal cord involved in bladder control.",
-    "question_id": "2",
-    "pmid": "15316838",
+    "aliases": [
+      "Onuf's nucleus"
+    ],
+    "definition": "A group of nerve cells in the lower spinal cord that helps control muscles used to hold urine in.",
     "review_status": "unverified"
   },
   {
     "term": "Central neural control",
-    "definition": "The brain's role in controlling bladder function.",
-    "question_id": "2",
-    "pmid": "15316838",
+    "aliases": [],
+    "definition": "Control of body functions by the brain and spinal cord, including signals involved in bladder storage and emptying.",
     "review_status": "unverified"
   },
   {
     "term": "Reuptake inhibition",
-    "definition": "A process that increases the amount of chemical messengers available for use.",
-    "question_id": "2",
-    "pmid": "15316838",
+    "aliases": [],
+    "definition": "Blocking nerve cells from taking certain chemical messengers back up after release, so those messengers can remain available longer.",
     "review_status": "unverified"
   },
   {
     "term": "Hyperkalemia",
-    "definition": "A condition where the potassium level in the blood is higher than normal.",
-    "question_id": "3",
-    "pmid": "16445274",
+    "aliases": [
+      "high blood potassium",
+      "high potassium level"
+    ],
+    "definition": "A higher-than-normal level of potassium in the blood.",
     "review_status": "unverified"
   },
   {
     "term": "Potassium homeostasis",
-    "definition": "The normal potassium balance in the body.",
-    "question_id": "3",
-    "pmid": "16445274",
+    "aliases": [
+      "potassium balance"
+    ],
+    "definition": "The processes that keep potassium levels in the body within a healthy range.",
     "review_status": "unverified"
   },
   {
     "term": "Diabetic nephropathy",
-    "definition": "Kidney diseases caused by diabetes.",
-    "question_id": "3",
-    "pmid": "16445274",
+    "aliases": [
+      "diabetic kidney disease"
+    ],
+    "definition": "Kidney damage caused by diabetes, often developing gradually over time.",
     "review_status": "unverified"
   },
   {
     "term": "Electrocardiographic changes",
-    "definition": "EKG changes that are typically seen with high potassium levels.",
-    "question_id": "3",
-    "pmid": "16445274",
+    "aliases": [
+      "ECG changes",
+      "EKG changes"
+    ],
+    "definition": "Changes seen on a recording of the heart’s electrical activity, which can have many causes.",
     "review_status": "unverified"
   },
   {
     "term": "Osmolarity",
-    "definition": "The kidney's ability to balance water in urine.",
-    "question_id": "3",
-    "pmid": "16445274",
+    "aliases": [
+      "osmolar concentration"
+    ],
+    "definition": "The concentration of dissolved particles in a liquid, measured per liter of solution.",
     "review_status": "unverified"
   },
   {
     "term": "Creatinine",
-    "definition": "A waste product from muscles.",
-    "question_id": "3",
-    "pmid": "16445274",
+    "aliases": [],
+    "definition": "A waste product made by muscles that is removed from the blood by the kidneys.",
     "review_status": "unverified"
   },
   {
     "term": "Arrhythmias",
-    "definition": "Abnormal heartbeats.",
-    "question_id": "3",
-    "pmid": "16445274",
+    "aliases": [
+      "arrhythmia",
+      "irregular heartbeat",
+      "abnormal heart rhythm"
+    ],
+    "definition": "Heartbeats that are too fast, too slow, or have an irregular rhythm.",
     "review_status": "unverified"
   },
   {
-    "term": "Beta2 agonists",
-    "definition": "Medicines called beta2 agonists.",
-    "question_id": "3",
-    "pmid": "16445274",
+    "term": "Beta-2 agonists",
+    "aliases": [
+      "beta2 agonists",
+      "beta-2 adrenergic agonists"
+    ],
+    "definition": "Medicines that activate beta-2 receptors. They often relax muscles around the airways and can also move potassium from the blood into cells.",
     "review_status": "unverified"
   },
   {
     "term": "IDDM",
-    "definition": "Insulin-Dependent Diabetes Mellitus, a type of diabetes requiring insulin",
-    "question_id": "4",
-    "pmid": "9803200",
+    "aliases": [
+      "insulin-dependent diabetes mellitus"
+    ],
+    "definition": "An older term usually associated with type 1 diabetes, in which the body makes little or no insulin. This label is no longer the preferred way to classify diabetes.",
     "review_status": "unverified"
   },
   {
     "term": "NIDDM",
-    "definition": "Non-Insulin-Dependent Diabetes Mellitus, a type of diabetes not requiring insulin",
-    "question_id": "4",
-    "pmid": "9803200",
+    "aliases": [
+      "non-insulin-dependent diabetes mellitus"
+    ],
+    "definition": "An older term usually associated with type 2 diabetes. The name is misleading because some people with type 2 diabetes need insulin treatment.",
     "review_status": "unverified"
   },
   {
-    "term": "fasting plasma glucose",
-    "definition": "blood sugar level measured after an overnight fast",
-    "question_id": "4",
-    "pmid": "9803200",
+    "term": "Fasting plasma glucose",
+    "aliases": [
+      "FPG",
+      "fasting blood glucose",
+      "fasting blood sugar"
+    ],
+    "definition": "A blood test that measures glucose after a person has not eaten or had drinks other than water for at least eight hours.",
     "review_status": "unverified"
   },
   {
-    "term": "hyperglycemia",
-    "definition": "high blood sugar levels",
-    "question_id": "4",
-    "pmid": "9803200",
+    "term": "Hyperglycemia",
+    "aliases": [
+      "high blood sugar",
+      "high blood glucose"
+    ],
+    "definition": "A higher-than-normal amount of glucose (sugar) in the blood.",
     "review_status": "unverified"
   },
   {
-    "term": "risk factors",
-    "definition": "factors that increase the chance of developing diabetes",
-    "question_id": "4",
-    "pmid": "9803200",
+    "term": "Risk factors",
+    "aliases": [],
+    "definition": "Things that make a person more likely to develop a health problem.",
     "review_status": "unverified"
   },
   {
-    "term": "hypertriglyceridemia",
-    "definition": "high levels of triglycerides in the blood",
-    "question_id": "4",
-    "pmid": "9803200",
+    "term": "Hypertriglyceridemia",
+    "aliases": [
+      "high triglycerides",
+      "high blood triglycerides"
+    ],
+    "definition": "A higher-than-normal level of triglycerides, a type of fat, in the blood.",
     "review_status": "unverified"
   },
   {
-    "term": "impaired glucose homeostasis",
-    "definition": "previous evidence of blood sugar imbalance",
-    "question_id": "4",
-    "pmid": "9803200",
+    "term": "Impaired glucose homeostasis",
+    "aliases": [
+      "impaired glucose regulation"
+    ],
+    "definition": "Difficulty keeping blood sugar levels within a healthy range.",
     "review_status": "unverified"
   },
   {
-    "term": "complications",
-    "definition": "health problems caused by diabetes",
-    "question_id": "4",
-    "pmid": "9803200",
+    "term": "Complications",
+    "aliases": [],
+    "definition": "Additional health problems that develop because of a disease, injury, or treatment.",
     "review_status": "unverified"
   },
   {
     "term": "Arthroscopic treatment",
-    "definition": "Minimally-invasive surgery using fine instruments to treat conditions inside a joint.",
-    "question_id": "5",
-    "pmid": "21636864",
+    "aliases": [
+      "arthroscopic surgery"
+    ],
+    "definition": "A procedure in which a clinician uses a small camera and instruments through small cuts to examine or treat a joint.",
     "review_status": "unverified"
   },
   {
     "term": "Popliteal cysts",
-    "definition": "Abnormal enlargements of the bursa (a fluid-filled sac) behind the knee.",
-    "question_id": "5",
-    "pmid": "21636864",
+    "aliases": [
+      "Baker's cyst",
+      "Baker cyst",
+      "popliteal cyst"
+    ],
+    "definition": "Fluid-filled swellings that form behind the knee when joint fluid collects there.",
     "review_status": "unverified"
   },
   {
     "term": "Magnetic resonance imaging",
-    "definition": "A type of imaging test that uses magnetic fields and radio waves to create detailed images of the body.",
-    "question_id": "5",
-    "pmid": "21636864",
+    "aliases": [
+      "MRI",
+      "MR imaging"
+    ],
+    "definition": "An imaging test that uses strong magnets and radio waves to make detailed pictures of structures inside the body.",
     "review_status": "unverified"
   },
   {
     "term": "Valvular opening",
-    "definition": "A one-way valve that allows fluid to flow out of the cyst but not back in.",
-    "question_id": "5",
-    "pmid": "21636864",
+    "aliases": [],
+    "definition": "In this knee-cyst context, a small opening that can act like a one-way valve between the knee joint and a cyst.",
     "review_status": "unverified"
   },
   {
     "term": "Intra-articular pathology",
-    "definition": "Damage or disease within the joint, such as cartilage degeneration or meniscus tears.",
-    "question_id": "5",
-    "pmid": "21636864",
+    "aliases": [
+      "intra-articular disease"
+    ],
+    "definition": "Disease, damage, or another abnormality located inside a joint.",
     "review_status": "unverified"
   },
   {
     "term": "Rauschning and Lindgren criteria",
-    "definition": "Specific guidelines used to evaluate knee joint symptoms and treatment outcomes.",
-    "question_id": "5",
-    "pmid": "21636864",
+    "aliases": [
+      "Rauschning-Lindgren grading"
+    ],
+    "definition": "A grading system used in studies of knee cysts to describe knee swelling, pain, movement limits, and related symptoms.",
     "review_status": "unverified"
   },
   {
     "term": "Cartilage degeneration",
-    "definition": "Wearing away of the cartilage that cushions the joints, leading to pain and stiffness.",
-    "question_id": "5",
-    "pmid": "21636864",
+    "aliases": [
+      "cartilage wear"
+    ],
+    "definition": "Gradual breakdown or damage of the smooth tissue that covers and cushions the ends of bones in a joint.",
     "review_status": "unverified"
   },
   {
     "term": "Meniscus tear",
-    "definition": "A tear in the cartilage that acts as a shock absorber in the knee, causing pain and instability.",
-    "question_id": "5",
-    "pmid": "21636864",
+    "aliases": [
+      "torn meniscus",
+      "meniscal tear"
+    ],
+    "definition": "A tear in one of the rubbery pieces of cartilage in the knee that help cushion the joint.",
     "review_status": "unverified"
   },
   {
-    "term": "hyperthyroidism",
-    "definition": "overactive thyroid",
-    "question_id": "6",
-    "pmid": "16127951",
+    "term": "Hyperthyroidism",
+    "aliases": [
+      "overactive thyroid"
+    ],
+    "definition": "A condition in which the thyroid gland makes too much thyroid hormone.",
     "review_status": "unverified"
   },
   {
     "term": "Graves' disease",
-    "definition": "a disease in which infection-preventing cells attack healthy cells",
-    "question_id": "6",
-    "pmid": "16127951",
+    "aliases": [
+      "Graves disease"
+    ],
+    "definition": "An autoimmune condition in which the immune system causes the thyroid gland to make too much thyroid hormone.",
     "review_status": "unverified"
   },
   {
-    "term": "thyroiditis",
-    "definition": "thyroid inflammation",
-    "question_id": "6",
-    "pmid": "16127951",
+    "term": "Thyroiditis",
+    "aliases": [
+      "thyroid inflammation"
+    ],
+    "definition": "Inflammation of the thyroid gland; depending on the cause and stage, thyroid hormone levels can become high or low.",
     "review_status": "unverified"
   },
   {
-    "term": "toxic multinodular goiter",
-    "definition": "one or more glandular growths making extra thyroid hormone",
-    "question_id": "6",
-    "pmid": "16127951",
+    "term": "Toxic multinodular goiter",
+    "aliases": [
+      "toxic nodular goiter"
+    ],
+    "definition": "An enlarged thyroid with several nodules that make too much thyroid hormone.",
     "review_status": "unverified"
   },
   {
-    "term": "toxic adenoma",
-    "definition": "a single growth making extra thyroid hormone",
-    "question_id": "6",
-    "pmid": "16127951",
+    "term": "Toxic adenoma",
+    "aliases": [
+      "toxic thyroid adenoma",
+      "autonomous thyroid nodule"
+    ],
+    "definition": "A single thyroid nodule that produces too much thyroid hormone.",
     "review_status": "unverified"
   },
   {
-    "term": "thyroid-stimulating hormone",
-    "definition": "hormones that act as messengers to the thyroid",
-    "question_id": "6",
-    "pmid": "16127951",
+    "term": "Thyroid-stimulating hormone",
+    "aliases": [
+      "TSH",
+      "thyrotropin"
+    ],
+    "definition": "A hormone made by the pituitary gland that signals the thyroid gland to make thyroid hormones.",
     "review_status": "unverified"
   },
   {
-    "term": "radionuclide uptake",
-    "definition": "test to measure thyroid function",
-    "question_id": "6",
-    "pmid": "16127951",
+    "term": "Radionuclide uptake",
+    "aliases": [
+      "radioactive tracer uptake"
+    ],
+    "definition": "A measure of how much of a radioactive tracer a body tissue takes up during certain imaging or function tests; thyroid iodine uptake is one example.",
     "review_status": "unverified"
   },
   {
-    "term": "thyroidectomy",
-    "definition": "thyroid removal",
-    "question_id": "6",
-    "pmid": "16127951",
+    "term": "Thyroidectomy",
+    "aliases": [
+      "thyroid removal surgery"
+    ],
+    "definition": "Surgery to remove some or all of the thyroid gland.",
     "review_status": "unverified"
   },
   {
-    "term": "streptococcal tonsillopharyngitis",
-    "definition": "Infection of the throat and tonsils caused by streptococcus bacteria",
-    "question_id": "7",
-    "pmid": "7864482",
+    "term": "Streptococcal tonsillopharyngitis",
+    "aliases": [
+      "strep throat",
+      "streptococcal pharyngitis"
+    ],
+    "definition": "An infection of the throat and tonsils caused by Streptococcus bacteria, commonly group A strep.",
     "review_status": "unverified"
   },
   {
-    "term": "Group A beta-hemolytic streptococci (GAS)",
-    "definition": "A type of streptococcus bacteria that commonly causes throat infections",
-    "question_id": "7",
-    "pmid": "7864482",
+    "term": "Group A Streptococcus",
+    "aliases": [
+      "GAS",
+      "group A strep",
+      "Streptococcus pyogenes",
+      "group A beta-hemolytic streptococci"
+    ],
+    "definition": "A group of bacteria that can cause strep throat, skin infections, and some other illnesses.",
     "review_status": "unverified"
   },
   {
-    "term": "Neisseria gonorrhea",
-    "definition": "A bacteria that causes sexually transmitted infections",
-    "question_id": "7",
-    "pmid": "7864482",
+    "term": "Neisseria gonorrhoeae",
+    "aliases": [
+      "N. gonorrhoeae",
+      "gonococcus"
+    ],
+    "definition": "The bacterium that causes gonorrhea, a sexually transmitted infection.",
     "review_status": "unverified"
   }
 ]
