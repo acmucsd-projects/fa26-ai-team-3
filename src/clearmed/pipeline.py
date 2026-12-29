@@ -41,7 +41,7 @@ def _verify(state: PipelineState) -> PipelineState:
 
 
 def _refine(state: PipelineState) -> PipelineState:
-    draft = refiner.refine(state["draft"], state["verdict"])
+    draft = refiner.refine(state["draft"], state["verdict"], atoms=state["atoms"])
     return {"draft": draft, "refine_passes": state.get("refine_passes", 0) + 1}
 
 
