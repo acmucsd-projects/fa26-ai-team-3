@@ -9,12 +9,7 @@ How refine() works:
      No model call, so a faithful draft can never get changed by accident.
   3. Unsupported claims, one sentence at a time: blank the flagged phrase out ("___") and ask the
      model to fill the blank from the source facts (e.g. "twice a day" -> "daily"). The model only
-     sees that one sentence, and its reply is only accepted if everything around the blank comes
-     back unchanged. So the wrong phrase is gone by construction and the rest of the draft stays
-     word-for-word the same. (Asking a 2B model to "fix X, change nothing else" doesn't work: at
-     temperature 0 it copies the text back unchanged, and on a 400-word draft it retypes it all.)
-     The model only gets the source facts that share a word with that sentence (_relevant), so it
-     can't stuff unrelated facts into the blank.
+     returns the missing words. Rebuild from the original sentence and verify again.
   4. Omissions: short draft (<= SHORT_DRAFT_WORDS) -> model works the fact into the draft;
      long draft -> model writes one plain sentence with the fact, added at the end.
   5. Clean each reply (drop <think> blocks, code fences, "Corrected draft:" labels, echoed prompt).
@@ -138,50 +133,81 @@ def _call(draft: str, verdict: str, model: str) -> str:
     return call_model(PROMPT, f"DRAFT:\n{draft}\n\nVERDICT:\n{verdict}", model=model)  # dont change, for free / local ollama models to avoid api keys
 
 
+FILL_PROMPT = (
+    "Fill in the blank (___) using SOURCE FACTS.\n"
+    "Reply with ONLY the missing words. Include units (mg, weeks). "
+    "Do not repeat words that are next to the blank. "
+    "If nothing fits, reply NONE.\n\n"
+    "Example:\n"
+    "SENTENCE: Take ___ of your water pill twice a day.\n"
+    "SOURCE FACTS: Furosemide 40 mg b.i.d.\n"
+    "Answer: 40 mg"
+)
+
+
 MAX_FILL_WORDS = 12
 
 
-def _fills(masked: str, fixed: str) -> list[str] | None:
-    """What the model wrote in each blank, or None if it changed anything outside the blanks.
+def _locate_claim(claim: str, draft: str) -> str | None:
+    """Return the exact phrase from `claim` that appears in `draft` (supports quoted labels like 'A4: ..., "29 patients"')."""
+    if claim.lower() in draft.lower():
+        return claim
+    for quoted in re.findall(r'"([^"]+)"', claim):
+        if quoted.strip() and quoted.lower() in draft.lower():
+            return quoted
+    return None
 
-    The text around the blanks must come back in order with nothing added before, between, or
-    after it, and each fill must be short and not start a new sentence.
-    """
-    parts = [p.strip() for p in masked.split(BLANK)]
-    fills, pos = [], 0
-    for i, part in enumerate(parts):
-        if part:
-            j = fixed.find(part, pos)
-            if j < 0:
-                return None
-            gap = fixed[pos:j].strip()
-        else:
-            j, gap = pos, ""
-        if i == len(parts) - 1 and part and i > 0:
-            # The last piece must END the reply. Matching its first occurrence breaks on fills
-            # with punctuation: for "... ___." a fill like "3.1 (low)" would match the "." in "3.1".
-            end = fixed.rstrip()
-            if not end.endswith(part) or len(end) - len(part) < pos:
-                return None
-            j = len(end) - len(part)
-            gap = fixed[pos:j].strip()
-        if i == 0:
-            if gap:
-                return None  # text added before the sentence
-        else:
-            fills.append(gap)
-        pos = j + len(part)
-    if parts[-1] and fixed[pos:].strip():
-        return None  # text added after the sentence (e.g. a copied extra sentence)
-    if not parts[-1]:
-        fills[-1] = (fills[-1] + " " + fixed[pos:]).strip()
-    cleaned = []
-    for f in fills:
-        f = f.strip().strip("*").strip()  # models like to **bold** what they fill in
-        if len(f.split()) > MAX_FILL_WORDS or re.search(r"[.!?]\s+\S", f):
-            return None
-        cleaned.append(f)
-    return cleaned
+
+def _trim_boundary_overlap(fill: str, before: str, after: str) -> str:
+    """Drop words at the start/end of `fill` that duplicate the adjacent words around the blank."""
+    words = fill.split()
+    before_words = before.split()
+    after_words = after.split()
+    for k in range(min(len(words), len(before_words)), 0, -1):
+        if [w.lower() for w in words[:k]] == [w.lower() for w in before_words[-k:]]:
+            words = words[k:]
+            break
+    for k in range(min(len(words), len(after_words)), 0, -1):
+        if [w.lower() for w in words[-k:]] == [w.lower() for w in after_words[:k]]:
+            words = words[:-k]
+            break
+    return " ".join(words)
+
+
+# Check number and unit together. The verifier still checks which fact they belong to.
+_QUANTITY = re.compile(
+    r"(?<![\d.])([+-]?(?:\d+(?:\.\d+)?|\.\d+))\s*(%|(?:mg|mcg|µg|g|kg|ml|l|units?|weeks?|days?|hours?)\b)?",
+    re.I,
+)
+
+
+def _quantities(text: str) -> set[tuple[str, str]]:
+    return {(number, unit.lower()) for number, unit in _QUANTITY.findall(text)}
+
+
+def _fill_blank(masked: str, claim: str, atoms: str, model: str) -> str | None:
+    """Ask the model for ONLY the words to put in `___`. An empty string deletes the phrase. None rejects the edit."""
+    rel = _relevant(atoms, masked)
+    if not rel.strip():
+        return ""  # Remove the flagged text without guessing a replacement.
+    user = f"SENTENCE: {masked}\nSOURCE FACTS: {rel}"
+    reply = clean_output(call_model(FILL_PROMPT, user, model=model))
+    if not reply or BLANK in reply:
+        return None
+    fill = reply.strip().strip("*").strip()
+    if fill.upper().rstrip(".") == "NONE":
+        return ""
+    before, _, after = masked.partition(BLANK)
+    fill = _trim_boundary_overlap(fill, before, after)
+    if len(fill.split()) > MAX_FILL_WORDS or re.search(r"[.!?]\s+\S", fill):
+        return None
+    if not fill or claim.lower() in fill.lower():
+        return None
+    # Include adjacent units or numbers when the blank covers only part of a dose.
+    added = _quantities(before + fill + after) - _quantities(masked)
+    if not added.issubset(_quantities(rel)):
+        return None
+    return fill
 
 
 def _only_additions(before: str, after: str) -> bool:
@@ -190,30 +216,27 @@ def _only_additions(before: str, after: str) -> bool:
 
 
 def _fix_claims(draft: str, claims: list[str], atoms: str, model: str) -> str:
-    """Blank out each flagged phrase, sentence by sentence, and let the model fill the blanks."""
+    """Blank out each flagged phrase, sentence by sentence, and fill only the blank."""
     spans = [(m.start(), m.end()) for m in _SENTENCE.finditer(draft) if m.group().strip()]
-    edits = []  # (start, end, new text)
-    for start, end in spans:
-        sentence = draft[start:end]
-        here = [c for c in claims if c.lower() in sentence.lower()]
-        if not here:
-            continue
-        lead = sentence[: len(sentence) - len(sentence.lstrip())]
-        masked = sentence.strip()
-        for c in here:
-            masked = re.sub(re.escape(c), BLANK, masked, flags=re.IGNORECASE)
-        # Don't show the model the wrong words: when it sees them, it just puts them back.
-        issues = "BLANK: fill the ___"
-        reply = clean_output(_call(masked, _with_source(issues, _relevant(atoms, masked)), model))
-        fills = _fills(masked, reply) if reply and BLANK not in reply else None
-        if fills is None or any(c.lower() in f.lower() for f in fills for c in here):
-            continue  # no clean fill: keep the sentence; the Verifier flags it again next pass
-        # Rebuild the sentence from the ORIGINAL text + the fills only, so nothing else can change.
-        pieces = masked.split(BLANK)
-        rebuilt = pieces[0] + "".join(f + p for f, p in zip(fills, pieces[1:]))
-        rebuilt = re.sub(r"[ \t]{2,}", " ", rebuilt)  # an empty fill (deleted phrase) leaves a double space
-        rebuilt = re.sub(r"\s+([.,;:!?])", r"\1", rebuilt) if any(not f for f in fills) else rebuilt
-        edits.append((start, end, lead + rebuilt))
+    edits = []
+    for claim in claims:
+        pattern = r"(?<!\w)" + re.escape(claim) + r"(?!\w)"
+        for match in re.finditer(pattern, draft, re.IGNORECASE):
+            left, right = match.span()
+            if any(left < end and right > start for start, end, _ in edits):
+                continue
+            for start, end in spans:
+                if start <= left and right <= end:
+                    masked = draft[start:left] + BLANK + draft[right:end]
+                    fill = _fill_blank(masked.strip(), claim, atoms, model)
+                    if fill is not None:
+                        if not fill:
+                            if draft[right:right+1] == " ":
+                                right += 1
+                            elif left and draft[left-1] == " ":
+                                left -= 1
+                        edits.append((left, right, fill))
+                    break
     for start, end, new in sorted(edits, reverse=True):  # back to front so offsets stay valid
         draft = draft[:start] + new + draft[end:]
     return draft
@@ -222,27 +245,29 @@ def _fix_claims(draft: str, claims: list[str], atoms: str, model: str) -> str:
 def refine(draft: str, verdict, model: str = DEFAULT_MODEL, *, atoms: str = "") -> str:
     """Return a corrected draft addressing the issues in `verdict`.
 
-    `atoms` (optional) = the source facts. Without them the Refiner can only delete a wrong claim
-    or guess the replacement, not look up the right one.
+    `atoms` (optional) = the source facts. Without them, remove the flagged phrase.
     """
     v = parse_verdict(verdict)
-    unsupported = _as_list(v.get("unsupported_claims"))
-    omissions = _as_list(v.get("omissions"))
+    unsupported = _as_list(v.get("unsupported_claims")) + _as_list(v.get("number_defects"))
+    omissions = _as_list(v.get("omissions")) + _as_list(v.get("critical_omissions"))
 
     if v and not unsupported and not omissions:
         return draft  # nothing flagged -> nothing to fix
 
-    if not v:  # unreadable verdict: pass it through as-is on the whole draft
+    if not v:
         fixed = clean_output(_call(draft, _with_source(str(verdict), atoms), model))
         return draft if not fixed or _too_long(draft, fixed) else fixed
 
     out = draft
     if unsupported:
-        located = [c for c in unsupported if c.lower() in draft.lower()]
+        located = []
+        for claim in unsupported:
+            hit = _locate_claim(claim, draft)
+            if hit:
+                located.append(hit)
+            else:
+                omissions.append(f'the draft wrongly says "{claim}"; state the correct fact')
         out = _fix_claims(out, located, atoms, model)
-        # A claim that isn't word-for-word in the draft (paraphrased) can't be blanked out;
-        # treat it like an omission: the model gets it as a note with the source facts.
-        omissions = omissions + [f'the draft wrongly says "{c}"; state the correct fact' for c in unsupported if c not in located]
 
     if omissions:
         issues = _with_source("\n".join(f"MISSING: {o}" for o in omissions), atoms)
