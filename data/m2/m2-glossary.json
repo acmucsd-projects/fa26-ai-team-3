@@ -3,7 +3,7 @@
     "term": "Peripheral nerves",
     "aliases": [],
     "definition": "Nerves outside the brain and spinal cord that carry messages between the central nervous system and the rest of the body.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Muscle spasm",
@@ -11,21 +11,7 @@
       "spasm"
     ],
     "definition": "A sudden, involuntary tightening of a muscle or group of muscles.",
-    "review_status": "unverified"
-  },
-  {
-    "term": "Limited laboratory screen",
-    "aliases": [],
-    "definition": "A small set of laboratory tests ordered to check for certain possible health problems.",
-    "review_status": "unverified"
-  },
-  {
-    "term": "Therapeutic trial",
-    "aliases": [
-      "trial of treatment"
-    ],
-    "definition": "A trial of a treatment to see whether it helps a particular person or condition.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Side-effect profile",
@@ -33,21 +19,21 @@
       "adverse-effect profile"
     ],
     "definition": "The kinds of unwanted effects a treatment may cause, including how often or how seriously they may occur.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Membrane-stabilizing drugs",
     "aliases": [],
-    "definition": "Medicines that affect the electrical activity of nerve or muscle cells. Some may be used to reduce muscle cramps, depending on the medicine.",
-    "review_status": "unverified"
+    "definition": "A broad label for medicines that reduce how easily nerve or muscle cells generate electrical signals. Some have been studied for muscle cramps, depending on the medicine.",
+    "review_status": "verified"
   },
   {
     "term": "Pathophysiology",
     "aliases": [
       "disease mechanisms"
     ],
-    "definition": "How a disease or health condition changes the normal way the body works.",
-    "review_status": "unverified"
+    "definition": "The study of how a disease or injury changes the way the body normally works.",
+    "review_status": "verified"
   },
   {
     "term": "Urinary incontinence",
@@ -56,7 +42,7 @@
       "loss of bladder control"
     ],
     "definition": "Unintentional leakage of urine because you cannot fully control when urine leaves the bladder.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Stress urinary incontinence",
@@ -65,7 +51,7 @@
       "stress incontinence"
     ],
     "definition": "Urine leakage during activities that put pressure on the bladder, such as coughing, sneezing, laughing, or exercising.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Neurotransmitters",
@@ -73,7 +59,7 @@
       "chemical messengers"
     ],
     "definition": "Chemicals that nerve cells use to send signals to other cells.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Serotonin",
@@ -82,7 +68,7 @@
       "5-HT"
     ],
     "definition": "A chemical messenger involved in mood, sleep, digestion, and other body functions.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Norepinephrine",
@@ -90,7 +76,7 @@
       "noradrenaline"
     ],
     "definition": "A chemical messenger and hormone involved in alertness, attention, and the body’s response to stress.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Pudendal somatic motor nucleus",
@@ -98,19 +84,13 @@
       "Onuf's nucleus"
     ],
     "definition": "A group of nerve cells in the lower spinal cord that helps control muscles used to hold urine in.",
-    "review_status": "unverified"
-  },
-  {
-    "term": "Central neural control",
-    "aliases": [],
-    "definition": "Control of body functions by the brain and spinal cord, including signals involved in bladder storage and emptying.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Reuptake inhibition",
     "aliases": [],
     "definition": "Blocking nerve cells from taking certain chemical messengers back up after release, so those messengers can remain available longer.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Hyperkalemia",
@@ -119,7 +99,7 @@
       "high potassium level"
     ],
     "definition": "A higher-than-normal level of potassium in the blood.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Potassium homeostasis",
@@ -127,7 +107,7 @@
       "potassium balance"
     ],
     "definition": "The processes that keep potassium levels in the body within a healthy range.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Diabetic nephropathy",
@@ -135,7 +115,7 @@
       "diabetic kidney disease"
     ],
     "definition": "Kidney damage caused by diabetes, often developing gradually over time.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Electrocardiographic changes",
@@ -144,7 +124,7 @@
       "EKG changes"
     ],
     "definition": "Changes seen on a recording of the heart’s electrical activity, which can have many causes.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Osmolarity",
@@ -152,13 +132,13 @@
       "osmolar concentration"
     ],
     "definition": "The concentration of dissolved particles in a liquid, measured per liter of solution.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Creatinine",
     "aliases": [],
     "definition": "A waste product made by muscles that is removed from the blood by the kidneys.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Arrhythmias",
@@ -168,7 +148,7 @@
       "abnormal heart rhythm"
     ],
     "definition": "Heartbeats that are too fast, too slow, or have an irregular rhythm.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Beta-2 agonists",
@@ -177,7 +157,7 @@
       "beta-2 adrenergic agonists"
     ],
     "definition": "Medicines that activate beta-2 receptors. They often relax muscles around the airways and can also move potassium from the blood into cells.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "IDDM",
@@ -185,7 +165,7 @@
       "insulin-dependent diabetes mellitus"
     ],
     "definition": "An older term usually associated with type 1 diabetes, in which the body makes little or no insulin. This label is no longer the preferred way to classify diabetes.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "NIDDM",
@@ -193,7 +173,7 @@
       "non-insulin-dependent diabetes mellitus"
     ],
     "definition": "An older term usually associated with type 2 diabetes. The name is misleading because some people with type 2 diabetes need insulin treatment.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Fasting plasma glucose",
@@ -203,7 +183,7 @@
       "fasting blood sugar"
     ],
     "definition": "A blood test that measures glucose after a person has not eaten or had drinks other than water for at least eight hours.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Hyperglycemia",
@@ -212,13 +192,7 @@
       "high blood glucose"
     ],
     "definition": "A higher-than-normal amount of glucose (sugar) in the blood.",
-    "review_status": "unverified"
-  },
-  {
-    "term": "Risk factors",
-    "aliases": [],
-    "definition": "Things that make a person more likely to develop a health problem.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Hypertriglyceridemia",
@@ -227,7 +201,7 @@
       "high blood triglycerides"
     ],
     "definition": "A higher-than-normal level of triglycerides, a type of fat, in the blood.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Impaired glucose homeostasis",
@@ -235,13 +209,7 @@
       "impaired glucose regulation"
     ],
     "definition": "Difficulty keeping blood sugar levels within a healthy range.",
-    "review_status": "unverified"
-  },
-  {
-    "term": "Complications",
-    "aliases": [],
-    "definition": "Additional health problems that develop because of a disease, injury, or treatment.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Arthroscopic treatment",
@@ -249,7 +217,7 @@
       "arthroscopic surgery"
     ],
     "definition": "A procedure in which a clinician uses a small camera and instruments through small cuts to examine or treat a joint.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Popliteal cysts",
@@ -259,7 +227,7 @@
       "popliteal cyst"
     ],
     "definition": "Fluid-filled swellings that form behind the knee when joint fluid collects there.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Magnetic resonance imaging",
@@ -268,29 +236,21 @@
       "MR imaging"
     ],
     "definition": "An imaging test that uses strong magnets and radio waves to make detailed pictures of structures inside the body.",
-    "review_status": "unverified"
-  },
-  {
-    "term": "Valvular opening",
-    "aliases": [],
-    "definition": "In this knee-cyst context, a small opening that can act like a one-way valve between the knee joint and a cyst.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Intra-articular pathology",
-    "aliases": [
-      "intra-articular disease"
-    ],
+    "aliases": [],
     "definition": "Disease, damage, or another abnormality located inside a joint.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Rauschning and Lindgren criteria",
     "aliases": [
       "Rauschning-Lindgren grading"
     ],
-    "definition": "A grading system used in studies of knee cysts to describe knee swelling, pain, movement limits, and related symptoms.",
-    "review_status": "unverified"
+    "definition": "A grading system used in studies of knee cysts to describe swelling, pain, limits on movement, and effects on daily activities.",
+    "review_status": "verified"
   },
   {
     "term": "Cartilage degeneration",
@@ -298,7 +258,7 @@
       "cartilage wear"
     ],
     "definition": "Gradual breakdown or damage of the smooth tissue that covers and cushions the ends of bones in a joint.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Meniscus tear",
@@ -307,7 +267,7 @@
       "meniscal tear"
     ],
     "definition": "A tear in one of the rubbery pieces of cartilage in the knee that help cushion the joint.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Hyperthyroidism",
@@ -315,7 +275,7 @@
       "overactive thyroid"
     ],
     "definition": "A condition in which the thyroid gland makes too much thyroid hormone.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Graves' disease",
@@ -323,7 +283,7 @@
       "Graves disease"
     ],
     "definition": "An autoimmune condition in which the immune system causes the thyroid gland to make too much thyroid hormone.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Thyroiditis",
@@ -331,15 +291,13 @@
       "thyroid inflammation"
     ],
     "definition": "Inflammation of the thyroid gland; depending on the cause and stage, thyroid hormone levels can become high or low.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Toxic multinodular goiter",
-    "aliases": [
-      "toxic nodular goiter"
-    ],
+    "aliases": [],
     "definition": "An enlarged thyroid with several nodules that make too much thyroid hormone.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Toxic adenoma",
@@ -348,7 +306,7 @@
       "autonomous thyroid nodule"
     ],
     "definition": "A single thyroid nodule that produces too much thyroid hormone.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Thyroid-stimulating hormone",
@@ -357,7 +315,7 @@
       "thyrotropin"
     ],
     "definition": "A hormone made by the pituitary gland that signals the thyroid gland to make thyroid hormones.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Radionuclide uptake",
@@ -365,7 +323,7 @@
       "radioactive tracer uptake"
     ],
     "definition": "A measure of how much of a radioactive tracer a body tissue takes up during certain imaging or function tests; thyroid iodine uptake is one example.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Thyroidectomy",
@@ -373,7 +331,7 @@
       "thyroid removal surgery"
     ],
     "definition": "Surgery to remove some or all of the thyroid gland.",
-    "review_status": "unverified"
+    "review_status": "verified"
   },
   {
     "term": "Streptococcal tonsillopharyngitis",
@@ -381,8 +339,8 @@
       "strep throat",
       "streptococcal pharyngitis"
     ],
-    "definition": "An infection of the throat and tonsils caused by Streptococcus bacteria, commonly group A strep.",
-    "review_status": "unverified"
+    "definition": "An infection of the throat and tonsils usually caused by group A Streptococcus (group A strep).",
+    "review_status": "verified"
   },
   {
     "term": "Group A Streptococcus",
@@ -392,8 +350,8 @@
       "Streptococcus pyogenes",
       "group A beta-hemolytic streptococci"
     ],
-    "definition": "A group of bacteria that can cause strep throat, skin infections, and some other illnesses.",
-    "review_status": "unverified"
+    "definition": "Bacteria, most commonly Streptococcus pyogenes, that can cause strep throat, some skin infections, and other illnesses.",
+    "review_status": "verified"
   },
   {
     "term": "Neisseria gonorrhoeae",
@@ -402,6 +360,6 @@
       "gonococcus"
     ],
     "definition": "The bacterium that causes gonorrhea, a sexually transmitted infection.",
-    "review_status": "unverified"
+    "review_status": "verified"
   }
 ]
